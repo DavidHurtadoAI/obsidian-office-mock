@@ -18,6 +18,31 @@ const cases = [
   ['meeting','02 - Seguimiento del proyecto Atlas'], ['spreadsheet','04 - Facturacion T3 2026'],
 ];
 const checks = [];
+async function measureEnd(p) {
+  const s = p.querySelector(':scope > .markdown-preview-sizer');
+  // Reading View renders blocks as they approach the viewport. Wait for a
+  // stable bottom, including the final Markdown block and the footer.
+  let previous, result;
+  for (let i = 0; i < 30; i++) {
+    p.scrollTop += Math.max(100, p.clientHeight * 0.8);
+    await new Promise(resolve => setTimeout(resolve, 120));
+    const footer = s.querySelector(':scope > .mod-footer');
+    const last = footer?.previousElementSibling;
+    const rect = p.getBoundingClientRect();
+    const gap = footer ? rect.bottom - footer.getBoundingClientRect().bottom : null;
+    const bottom = p.scrollHeight - p.clientHeight - p.scrollTop;
+    const ready = bottom <= 1 && last?.className.startsWith('el-') && last.offsetHeight > 0;
+    result = {
+      padding: parseFloat(getComputedStyle(s).paddingBottom), gap,
+      scrollable: p.scrollHeight > p.clientHeight + 1,
+      lastVisible: !!last && last.getBoundingClientRect().bottom <= rect.bottom + 1,
+      stable: !!ready && previous === p.scrollHeight
+    };
+    if (result.stable) break;
+    previous = ready ? p.scrollHeight : undefined;
+  }
+  return result;
+}
 function contrast(fg,bg) {
   const linear=parts=>{const c=parts.map(x=>x/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return c[0]*.2126+c[1]*.7152+c[2]*.0722;};
   const a=linear(fg.match(/[\d.]+/g).slice(0,3).map(Number));
@@ -40,6 +65,14 @@ try {
         if (mode==='preview') for(let i=0;i<40;i++) {
           if(await run(()=>{const v=officeLayoutLeaf.view,r=v.previewMode.renderer;return r.lastText===v.data&&!r.queued&&!r.parsing;}))break;
           await pause(50);
+        }
+        if (mode === 'preview') {
+          const end = await c.evaluate('(' + measureEnd.toString() + ')(officeLayoutLeaf.view.previewMode.containerEl.querySelector(".markdown-preview-view"))');
+          assert.ok(end.padding === 0 && end.stable && end.lastVisible
+            && end.gap !== null && end.gap >= -2
+            && (!end.scrollable || end.gap <= 1), JSON.stringify({dark, width, type, end}));
+          await run(() => { officeLayoutLeaf.view.previewMode.containerEl.querySelector('.markdown-preview-view').scrollTop = 0; });
+          await pause(250);
         }
         const state=await run(mode=>{
           const v=officeLayoutLeaf.view,p=mode==='preview'?v.previewMode.containerEl.querySelector('.markdown-preview-view'):v.contentEl.querySelector('.markdown-source-view');

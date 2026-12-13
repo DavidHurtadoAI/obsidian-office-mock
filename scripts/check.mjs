@@ -38,6 +38,23 @@ for (const mode of ['.markdown-preview-view', '.markdown-source-view']) {
   assert.equal(styles.width, '100%', mode + ' blank columns follow cell widths');
   assert.equal(styles['pointer-events'], 'none', mode + ' blank rows cannot intercept editing');
 }
+// The renderer writes an inline bottom padding when the reading pane resizes.
+const readingEnd = 'office-mock-reading-end';
+const endRules = [];
+tree.walkDecls('animation', d => {
+  if (d.value.includes(readingEnd)) endRules.push(d);
+});
+assert.equal(endRules.length, 1, 'Reading scroll limit is scoped to one rule');
+const limit = endRules[0];
+assert.equal(limit.parent.selector, '.markdown-reading-view > .markdown-preview-view > .markdown-preview-sizer');
+assert.equal(limit.parent.parent.name, 'container');
+assert.match(limit.parent.parent.params, /^office-clean /);
+assert.match(limit.value, /\b0s\b/);
+assert.match(limit.value, /\bforwards\b/);
+const frame = tree.nodes.find(n => n.name === 'keyframes' && n.params === readingEnd);
+assert.equal(frame?.first.selector, 'to');
+assert.equal(frame.first.first.prop, 'padding-bottom');
+assert.equal(frame.first.first.value, '0');
 let selectors = 0, resources = 0;
 const declarations = [];
 tree.walkDecls(decl => declarations.push(decl));
