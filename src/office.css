@@ -712,3 +712,80 @@ DEALINGS IN THE SOFTWARE.
     animation: office-mock-reading-end 0s forwards;
   }
 }
+
+/* File links stay clickable. A marked filename without a link remains text. */
+.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer a.internal-link:is([data-href$=".pdf" i], [data-href$=".doc" i], [data-href$=".docx" i], [data-href$=".xls" i], [data-href$=".xlsx" i], [data-href$=".ppt" i], [data-href$=".pptx" i], [data-href$=".csv" i], [data-href$=".zip" i], [data-href$=".odt" i], [data-href$=".ods" i], [data-href$=".odp" i], [data-href$=".rtf" i], [data-href$=".txt" i], [data-href$=".png" i], [data-href$=".jpg" i], [data-href$=".jpeg" i], [data-href$=".webp" i], [data-href$=".mp3" i], [data-href$=".mp4" i]),
+.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer strong ~ a.internal-link:is([data-href$=".docx.md" i], [data-href$=".xlsx.md" i], [data-href$=".pptx.md" i]),
+.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer strong ~ code,
+.markdown-preview-view.office-email:not(.office-demo) > .markdown-preview-sizer > .el-h1 + .el-blockquote code {
+  display: inline-block;
+  max-width: 100%;
+  margin-block: 3px;
+  padding: 5px 11px 5px 34px;
+  border: 1px solid var(--oc-strong);
+  border-radius: 6px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M20%2011%2011%2020a5.7%205.7%200%200%201-8-8l9-9a4%204%200%200%201%205.66%205.66l-9%209a2.1%202.1%200%200%201-3-3L14%206.3%22%20fill%3D%22none%22%20stroke%3D%22%232f4fae%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") 9px center / 17px 17px no-repeat var(--oc-surface);
+  color: var(--oc-ink);
+  font: 500 14px/20px var(--oc-interface-font);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+  text-decoration: none;
+  box-shadow: 0 1px 2px #17202d0a;
+}
+.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer a.internal-link:is([data-href$=".pdf" i], [data-href$=".doc" i], [data-href$=".docx" i], [data-href$=".xls" i], [data-href$=".xlsx" i], [data-href$=".ppt" i], [data-href$=".pptx" i], [data-href$=".csv" i], [data-href$=".zip" i], [data-href$=".odt" i], [data-href$=".ods" i], [data-href$=".odp" i], [data-href$=".rtf" i], [data-href$=".txt" i], [data-href$=".png" i], [data-href$=".jpg" i], [data-href$=".jpeg" i], [data-href$=".webp" i], [data-href$=".mp3" i], [data-href$=".mp4" i]):hover,
+.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer strong ~ a.internal-link:is([data-href$=".docx.md" i], [data-href$=".xlsx.md" i], [data-href$=".pptx.md" i]):hover {
+  border-color: var(--oc-accent);
+  color: var(--oc-accent);
+  text-decoration: underline;
+}
+
+/* Give later sections a numbered empty row above the heading. The heading
+   uses the next number. Only a table directly following it gets a lower row. */
+.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .el-table ~ :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6) {
+  padding-top: 33px;
+  background: linear-gradient(to bottom, var(--oc-surface) 27px, var(--oc-line) 27px 28px, var(--oc-soft) 28px);
+}
+.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .el-table ~ :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6)::before {
+  height: 28px;
+  bottom: auto;
+  border-bottom: 1px solid var(--oc-line);
+}
+.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .el-table ~ :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6)::after {
+  content: counter(oc-row);
+  counter-increment: oc-row;
+  position: absolute;
+  inset: 28px auto 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  background: var(--oc-alt);
+  color: var(--oc-muted);
+  font: 400 13px/20px var(--oc-interface-font);
+  border-right: 1px solid var(--oc-strong);
+  pointer-events: none;
+}
+.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .el-table ~ :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6) + .el-table::before {
+  content: counter(oc-row);
+  counter-increment: oc-row;
+  display: block;
+  width: 100%;
+  height: 28px;
+  padding-right: calc(100% - 46px);
+  text-align: center;
+  background: linear-gradient(to right, var(--oc-alt) 45px, var(--oc-strong) 45px 46px, var(--oc-surface) 46px);
+  color: var(--oc-muted);
+  font: 400 13px/27px var(--oc-interface-font);
+  border-bottom: 1px solid var(--oc-line);
+  pointer-events: none;
+}
+
+/* In Live Preview keep existing Markdown blank lines. Fill only missing gaps. */
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer > .cm-contentContainer > .cm-content > .cm-table-widget ~ :not([class~="HyperMD-empty-line"]) + .cm-line.HyperMD-header,
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer > .cm-contentContainer > .cm-content > .cm-table-widget + .cm-line.HyperMD-header {
+  border-top: 28px solid var(--oc-surface);
+}
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer > .cm-contentContainer > .cm-content > .cm-table-widget ~ .cm-line.HyperMD-header + .cm-table-widget {
+  padding-top: 28px;
+}

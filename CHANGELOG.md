@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6 — 2026-12-13
+
+- Show a paperclip and filename for file links and marked attachments in document and email Reading View.
+- Put a blank row above and below later spreadsheet table headings. Preserve existing blank lines in Live Preview.
+
 ## 1.0.5 — 2026-12-13
 
 - Show all tables in a spreadsheet note on a single sheet with one formula bar and one sheet tab.

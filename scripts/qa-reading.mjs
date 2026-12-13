@@ -30,6 +30,13 @@ for(const [folder,target]of [['examples','Ejemplos'],['templates','Plantillas']]
  }
 }
 const original=await run(()=>({dark:document.body.classList.contains('theme-dark'),light:document.body.classList.contains('theme-light'),properties:app.vault.getConfig('propertiesInDocument')}));
+function checkPaperclip(p,email) {
+  const links = [...p.querySelectorAll('.markdown-preview-sizer > :is(.el-p,.el-blockquote) p :is(a,code)')];
+  const clip = el => getComputedStyle(el).backgroundImage.includes('data:image/svg+xml')
+    && getComputedStyle(el).paddingLeft === '34px';
+  return links.length === (email ? 1 : 6) && links[0].matches('a.internal-link:not(.is-unresolved)')
+    && links.every((el,i) => clip(el) === (i < 4)) && p.scrollWidth <= p.clientWidth + 1;
+}
 function checkContinuousSheet(p) {
   const s = p.querySelector('.markdown-preview-sizer');
   const tables = [...s.querySelectorAll(':scope > .el-table')];
@@ -40,7 +47,12 @@ function checkContinuousSheet(p) {
     && getComputedStyle(s,'::after').backgroundImage.includes('width%3D%221400%22')
     && tables.every((box,i) => {
       const col = getComputedStyle(box.querySelector('th'),'::before').content;
-      return getComputedStyle(box,'::before').content === 'none'
+      const gap = getComputedStyle(box,'::before');
+      const heading = box.previousElementSibling;
+      const separated = i === 0 ? gap.content === 'none' : gap.content.includes('oc-row')
+        && parseFloat(gap.height) === 28 && parseFloat(getComputedStyle(heading).paddingTop) === 33
+        && getComputedStyle(heading,'::after').content.includes('oc-row');
+      return separated
         && getComputedStyle(box,'::after').content === 'none'
         && getComputedStyle(box).paddingBottom === '0px'
         && getComputedStyle(box.querySelector('table')).counterReset === 'none'
@@ -117,6 +129,12 @@ try{
     return getComputedStyle(th).overflow==='visible'&&getComputedStyle(th,'::before').content.includes('oc-col')&&getComputedStyle(tr,'::before').content.includes('oc-row')&&parseFloat(getComputedStyle(el).paddingBottom)>0&&getComputedStyle(p.querySelector('.mod-footer'),'::before').content.includes('Hoja 1')&&getComputedStyle(p.querySelector('td[align="right"]')).textAlign==='right'&&[...p.querySelectorAll('tbody tr')].every(row=>row.innerText.trim());
    }));
   }
+ }
+ for(const name of ['Correo con adjunto QA.md','Adjuntos QA.md']){
+  await open(fixtureFolder+'/'+name);
+  check(name+' shows file chips and preserves ordinary links and code',await c.evaluate(
+    '(' + checkPaperclip.toString() + ')(officeCleanQaLeaf.view.previewMode.containerEl.querySelector(".markdown-preview-view"),'+name.startsWith('Correo')+')'
+  ));
  }
  await open(fixtureFolder+'/Una hoja QA.md');
  check('three tables share one sheet with intervening text rows', await c.evaluate(

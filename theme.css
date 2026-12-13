@@ -1,4 +1,4 @@
-/* Office Mock 1.0.5 | MIT | David Hurtado
+/* Office Mock 1.0.6 | MIT | David Hurtado
 Third-party icon licenses: THIRD_PARTY_NOTICES.md. No remote resources or runtime scripts. */
 
 /* MIT License
@@ -1539,6 +1539,23 @@ button:focus-visible {
   overflow-wrap: anywhere;
 }
 
+.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer strong ~ code {
+  display: inline-block;
+  max-width: 100%;
+  margin-block: 3px;
+  padding: 5px 11px 5px 34px;
+  border: 1px solid var(--oc-strong);
+  border-radius: 6px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M20%2011%2011%2020a5.7%205.7%200%200%201-8-8l9-9a4%204%200%200%201%205.66%205.66l-9%209a2.1%202.1%200%200%201-3-3L14%206.3%22%20fill%3D%22none%22%20stroke%3D%22%232f4fae%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") 9px center / 17px 17px no-repeat var(--oc-surface);
+  color: var(--oc-ink);
+  font: 500 14px/20px var(--oc-interface-font);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+  text-decoration: none;
+  box-shadow: 0 1px 2px #17202d0a;
+}
+
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > :is(.el-ul, .el-ol) > :is(ul, ol) > li::before {
   content: counter(oc-row);
   position: absolute;
@@ -1576,11 +1593,11 @@ button:focus-visible {
   border-right-color: var(--oc-strong);
 }
 
+/* La hoja aplica formato al table-editor existente; no crea celdas nuevas. */
+
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ .el-table {
   padding-top: 0;
 }
-
-/* La hoja aplica formato al table-editor existente; no crea celdas nuevas. */
 
 .markdown-preview-view:where(.office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer > :is(.mod-header, .mod-frontmatter) + [class^="el-"]:not(.mod-frontmatter) {
   padding-top: 52px;
@@ -1614,6 +1631,11 @@ button:focus-visible {
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget {
   --oc-blank-height: 0px;
   --oc-grid-line: #dde1e6;
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6) {
+  padding-top: 33px;
+  background: linear-gradient(to bottom, var(--oc-surface) 27px, var(--oc-line) 27px 28px, var(--oc-soft) 28px);
 }
 
 .theme-dark .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-email {
@@ -1677,14 +1699,6 @@ button:focus-visible {
   display: none;
 }
 
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) .cm-line[class~="HyperMD-header"]::after {
-  display: none;
-}
-
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) .cm-table-widget :is(th, td)[align="right"] {
-  text-align: right;
-}
-
 @container office-clean (max-width: 760px) {
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::after {
   background-image: var(--oc-toolbar-small);
@@ -1710,6 +1724,14 @@ button:focus-visible {
 }
 
 /* Extend each native column and the row header below the data. */
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) .cm-line[class~="HyperMD-header"]::after {
+  display: none;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) .cm-table-widget :is(th, td)[align="right"] {
+  text-align: right;
+}
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) .cm-table-widget :is(th, td)[align="center"] {
   text-align: center;
@@ -1747,10 +1769,55 @@ button:focus-visible {
   padding: 20px 24px;
 }
 
+.markdown-preview-view.office-email:where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote code {
+  display: inline-block;
+  max-width: 100%;
+  margin-block: 3px;
+  padding: 5px 11px 5px 34px;
+  border: 1px solid var(--oc-strong);
+  border-radius: 6px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M20%2011%2011%2020a5.7%205.7%200%200%201-8-8l9-9a4%204%200%200%201%205.66%205.66l-9%209a2.1%202.1%200%200%201-3-3L14%206.3%22%20fill%3D%22none%22%20stroke%3D%22%232f4fae%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") 9px center / 17px 17px no-repeat var(--oc-surface);
+  color: var(--oc-ink);
+  font: 500 14px/20px var(--oc-interface-font);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+  text-decoration: none;
+  box-shadow: 0 1px 2px #17202d0a;
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6)::before {
+  height: 28px;
+  bottom: auto;
+  border-bottom: 1px solid var(--oc-line);
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6)::after {
+  content: counter(oc-row);
+  counter-increment: oc-row;
+  position: absolute;
+  inset: 28px auto 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  background: var(--oc-alt);
+  color: var(--oc-muted);
+  font: 400 13px/20px var(--oc-interface-font);
+  border-right: 1px solid var(--oc-strong);
+  pointer-events: none;
+}
+
+/* Keep Obsidian's add-row handle next to the last editable cell. */
+
 .theme-dark .markdown-preview-view:where(.office-email, .office-meeting):where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote {
   border: 1px solid color-mix(in srgb, var(--oc-accent) 18%, #1c2736);
   background: linear-gradient(110deg, var(--oc-soft), #1c2736 85%);
 }
+
+/* BEGIN OFFICE COLOR CHROME */
+
+/* Solo dibujos SVG; las etiquetas usan la fuente de interfaz de Obsidian. */
 
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > :is(.el-ul, .el-ol) > :is(ul, ol) > li > .list-bullet {
   display: none;
@@ -1790,8 +1857,6 @@ button:focus-visible {
   pointer-events: none;
 }
 
-/* Keep Obsidian's add-row handle next to the last editable cell. */
-
 .markdown-preview-view.office-email:where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote::before {
   left: 16px;
   top: 20px;
@@ -1799,9 +1864,9 @@ button:focus-visible {
   background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2244%22%20height%3D%2244%22%20viewBox%3D%220%200%2044%2044%22%3E%3Cg%20transform%3D%22translate(10%209)%20scale(1)%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%228%22%20r%3D%223%22%2F%3E%3Cpath%20d%3D%22M5%2021v-2a7%207%200%200%201%2014%200v2%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center / contain no-repeat var(--oc-brand);
 }
 
-/* BEGIN OFFICE COLOR CHROME */
-
-/* Solo dibujos SVG; las etiquetas usan la fuente de interfaz de Obsidian. */
+.theme-dark .markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer strong ~ code {
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M20%2011%2011%2020a5.7%205.7%200%200%201-8-8l9-9a4%204%200%200%201%205.66%205.66l-9%209a2.1%202.1%200%200%201-3-3L14%206.3%22%20fill%3D%22none%22%20stroke%3D%22%23a6b7ff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") 9px center / 17px 17px no-repeat var(--oc-surface);
+}
 
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ .el-table :is(table, thead th)::before {
   content: none;
@@ -1889,6 +1954,50 @@ button:focus-visible {
   pointer-events: none;
 }
 
+/* Hide only the decorative SVG layers. Keep the header gradient at every width. */
+@container office-clean (max-width: 1100px) {
+.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
+  --oc-search: none;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
+  --oc-search: none;
+}
+}
+
+@container office-clean (max-width: 420px) {
+.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
+  --oc-right: none;
+}
+
+.markdown-preview-view.office-email:where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote {
+  padding-left: 16px;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
+  --oc-right: none;
+}
+}
+
+/* END OFFICE COLOR CHROME */
+
+/* Obsidian sets bottom padding inline on every pane resize. A zero-duration
+   keyframe keeps the reading footer at the scroll limit without moving text
+   or changing the renderer's min-height for virtualized sections. */
+@keyframes office-mock-reading-end {
+to {
+  padding-bottom: 0;
+}
+}
+
+@container office-clean (min-width: 0) {
+.markdown-reading-view > .markdown-preview-view > .markdown-preview-sizer {
+  animation: office-mock-reading-end 0s forwards;
+}
+}
+
+/* File links stay clickable. A marked filename without a link remains text. */
+
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::after {
   content: var(--oc-command-labels);
   position: absolute;
@@ -1942,67 +2051,83 @@ button:focus-visible {
   pointer-events: none;
 }
 
+.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer a.internal-link:is([data-href$=".pdf" i], [data-href$=".doc" i], [data-href$=".docx" i], [data-href$=".xls" i], [data-href$=".xlsx" i], [data-href$=".ppt" i], [data-href$=".pptx" i], [data-href$=".csv" i], [data-href$=".zip" i], [data-href$=".odt" i], [data-href$=".ods" i], [data-href$=".odp" i], [data-href$=".rtf" i], [data-href$=".txt" i], [data-href$=".png" i], [data-href$=".jpg" i], [data-href$=".jpeg" i], [data-href$=".webp" i], [data-href$=".mp3" i], [data-href$=".mp4" i]) {
+  display: inline-block;
+  max-width: 100%;
+  margin-block: 3px;
+  padding: 5px 11px 5px 34px;
+  border: 1px solid var(--oc-strong);
+  border-radius: 6px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M20%2011%2011%2020a5.7%205.7%200%200%201-8-8l9-9a4%204%200%200%201%205.66%205.66l-9%209a2.1%202.1%200%200%201-3-3L14%206.3%22%20fill%3D%22none%22%20stroke%3D%22%232f4fae%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") 9px center / 17px 17px no-repeat var(--oc-surface);
+  color: var(--oc-ink);
+  font: 500 14px/20px var(--oc-interface-font);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+  text-decoration: none;
+  box-shadow: 0 1px 2px #17202d0a;
+}
+
+/* Give later sections a numbered empty row above the heading. The heading
+   uses the next number. Only a table directly following it gets a lower row. */
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6) + .el-table::before {
+  content: counter(oc-row);
+  counter-increment: oc-row;
+  display: block;
+  width: 100%;
+  height: 28px;
+  padding-right: calc(100% - 46px);
+  text-align: center;
+  background: linear-gradient(to right, var(--oc-alt) 45px, var(--oc-strong) 45px 46px, var(--oc-surface) 46px);
+  color: var(--oc-muted);
+  font: 400 13px/27px var(--oc-interface-font);
+  border-bottom: 1px solid var(--oc-line);
+  pointer-events: none;
+}
+
 .theme-dark .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget :is(th, td) {
   border-right: 1px solid #34465e;
   border-bottom: 1px solid #34465e;
 }
 
-/* Hide only the decorative SVG layers. Keep the header gradient at every width. */
-@container office-clean (max-width: 1100px) {
-.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
-  --oc-search: none;
+.theme-dark .markdown-preview-view.office-email:where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote code {
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M20%2011%2011%2020a5.7%205.7%200%200%201-8-8l9-9a4%204%200%200%201%205.66%205.66l-9%209a2.1%202.1%200%200%201-3-3L14%206.3%22%20fill%3D%22none%22%20stroke%3D%22%23a6b7ff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") 9px center / 17px 17px no-repeat var(--oc-surface);
 }
-
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
-  --oc-search: none;
-}
-}
-
-@container office-clean (max-width: 420px) {
-.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
-  --oc-right: none;
-}
-
-.markdown-preview-view.office-email:where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote {
-  padding-left: 16px;
-}
-
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
-  --oc-right: none;
-}
-}
-
-/* END OFFICE COLOR CHROME */
-
-/* Obsidian sets bottom padding inline on every pane resize. A zero-duration
-   keyframe keeps the reading footer at the scroll limit without moving text
-   or changing the renderer's min-height for virtualized sections. */
-@keyframes office-mock-reading-end {
-to {
-  padding-bottom: 0;
-}
-}
-
-@container office-clean (min-width: 0) {
-.markdown-reading-view > .markdown-preview-view > .markdown-preview-sizer {
-  animation: office-mock-reading-end 0s forwards;
-}
-}
-
-/* Dark document surfaces and offline SVG variants. */
 
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ .el-table thead th:first-child {
   outline: none;
 }
+
+/* In Live Preview keep existing Markdown blank lines. Fill only missing gaps. */
 
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget tr:focus-within::before {
   background: var(--oc-soft);
   color: var(--oc-accent);
 }
 
+.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer strong ~ a.internal-link:is([data-href$=".docx.md" i], [data-href$=".xlsx.md" i], [data-href$=".pptx.md" i]) {
+  display: inline-block;
+  max-width: 100%;
+  margin-block: 3px;
+  padding: 5px 11px 5px 34px;
+  border: 1px solid var(--oc-strong);
+  border-radius: 6px;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M20%2011%2011%2020a5.7%205.7%200%200%201-8-8l9-9a4%204%200%200%201%205.66%205.66l-9%209a2.1%202.1%200%200%201-3-3L14%206.3%22%20fill%3D%22none%22%20stroke%3D%22%232f4fae%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") 9px center / 17px 17px no-repeat var(--oc-surface);
+  color: var(--oc-ink);
+  font: 500 14px/20px var(--oc-interface-font);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  vertical-align: middle;
+  text-decoration: none;
+  box-shadow: 0 1px 2px #17202d0a;
+}
+
 .theme-dark .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget tr::before {
   border-bottom: 1px solid #34465e;
 }
+
+/* Dark document surfaces and offline SVG variants. */
 
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget tbody tr:last-child td {
   overflow: visible;
@@ -2101,6 +2226,12 @@ to {
               var(--oc-formula) left 92px / 1400px 40px no-repeat var(--oc-surface);
 }
 
+.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer a.internal-link:is([data-href$=".pdf" i], [data-href$=".doc" i], [data-href$=".docx" i], [data-href$=".xls" i], [data-href$=".xlsx" i], [data-href$=".ppt" i], [data-href$=".pptx" i], [data-href$=".csv" i], [data-href$=".zip" i], [data-href$=".odt" i], [data-href$=".ods" i], [data-href$=".odp" i], [data-href$=".rtf" i], [data-href$=".txt" i], [data-href$=".png" i], [data-href$=".jpg" i], [data-href$=".jpeg" i], [data-href$=".webp" i], [data-href$=".mp3" i], [data-href$=".mp4" i]):hover {
+  border-color: var(--oc-accent);
+  color: var(--oc-accent);
+  text-decoration: underline;
+}
+
 .theme-dark .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
   border-bottom: 1px solid #1c273626;
   box-shadow: inset 0 1px #1c273612;
@@ -2108,6 +2239,20 @@ to {
 
 .theme-dark .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::after {
   border-bottom: 1px solid color-mix(in srgb, var(--oc-accent) 22%, #1c2736);
+}
+
+.theme-dark .markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer a.internal-link:is([data-href$=".pdf" i], [data-href$=".doc" i], [data-href$=".docx" i], [data-href$=".xls" i], [data-href$=".xlsx" i], [data-href$=".ppt" i], [data-href$=".pptx" i], [data-href$=".csv" i], [data-href$=".zip" i], [data-href$=".odt" i], [data-href$=".ods" i], [data-href$=".odp" i], [data-href$=".rtf" i], [data-href$=".txt" i], [data-href$=".png" i], [data-href$=".jpg" i], [data-href$=".jpeg" i], [data-href$=".webp" i], [data-href$=".mp3" i], [data-href$=".mp4" i]) {
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M20%2011%2011%2020a5.7%205.7%200%200%201-8-8l9-9a4%204%200%200%201%205.66%205.66l-9%209a2.1%202.1%200%200%201-3-3L14%206.3%22%20fill%3D%22none%22%20stroke%3D%22%23a6b7ff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") 9px center / 17px 17px no-repeat var(--oc-surface);
+}
+
+.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer strong ~ a.internal-link:is([data-href$=".docx.md" i], [data-href$=".xlsx.md" i], [data-href$=".pptx.md" i]):hover {
+  border-color: var(--oc-accent);
+  color: var(--oc-accent);
+  text-decoration: underline;
+}
+
+.theme-dark .markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-meeting, .office-plain, .office-spreadsheet) > .markdown-preview-sizer strong ~ a.internal-link:is([data-href$=".docx.md" i], [data-href$=".xlsx.md" i], [data-href$=".pptx.md" i]) {
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2222%22%20height%3D%2222%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cpath%20d%3D%22M20%2011%2011%2020a5.7%205.7%200%200%201-8-8l9-9a4%204%200%200%201%205.66%205.66l-9%209a2.1%202.1%200%200%201-3-3L14%206.3%22%20fill%3D%22none%22%20stroke%3D%22%23a6b7ff%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") 9px center / 17px 17px no-repeat var(--oc-surface);
 }
 
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget tbody tr:last-child td:first-child::before {
@@ -2250,6 +2395,18 @@ to {
   padding-top: 0;
 }
 
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-table-widget + .cm-line[class~="HyperMD-header"] {
+  border-top: 28px solid var(--oc-surface);
+}
+
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-table-widget:nth-last-child(1 of .cm-table-widget, .cm-line:not([class~="HyperMD-empty-line"])) {
   --oc-blank-height: calc(12 * 28px);
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-table-widget ~ :not([class~="HyperMD-empty-line"]) + .cm-line[class~="HyperMD-header"] {
+  border-top: 28px solid var(--oc-surface);
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-table-widget ~ .cm-line[class~="HyperMD-header"] + .cm-table-widget {
+  padding-top: 28px;
 }
