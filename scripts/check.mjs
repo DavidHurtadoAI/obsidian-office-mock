@@ -27,6 +27,17 @@ assert.ok(!/\bC:\\|@Nexus/.test(css), 'No local paths in the distributed theme')
 assert.ok(!/:has\(/.test(css), 'No expensive ancestor matching');
 assert.ok(!/@import\b/.test(css), 'No network imports');
 assert.ok(!/url\(\s*["']?(?!data:)[^\s"')]/i.test(css), 'Every resource is embedded');
+assert.ok(!css.includes('var(--oc-grid)'), 'A fixed grid cannot follow native column widths');
+for (const mode of ['.markdown-preview-view', '.markdown-source-view']) {
+  const columns = [];
+  tree.walkRules(rule => {
+    if (rule.selector.startsWith(mode) && rule.selector.includes('.office-spreadsheet')
+        && rule.selector.endsWith('tbody tr:last-child td::after')) columns.push(...rule.nodes);
+  });
+  const styles = Object.fromEntries(columns.map(d => [d.prop,d.value]));
+  assert.equal(styles.width, '100%', mode + ' blank columns follow cell widths');
+  assert.equal(styles['pointer-events'], 'none', mode + ' blank rows cannot intercept editing');
+}
 let selectors = 0, resources = 0;
 const declarations = [];
 tree.walkDecls(decl => declarations.push(decl));

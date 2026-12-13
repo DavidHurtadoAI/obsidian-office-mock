@@ -44,8 +44,15 @@ try {
         const state=await run(mode=>{
           const v=officeLayoutLeaf.view,p=mode==='preview'?v.previewMode.containerEl.querySelector('.markdown-preview-view'):v.contentEl.querySelector('.markdown-source-view');
           const s=p.querySelector(mode==='preview'?'.markdown-preview-sizer':'.cm-sizer');
+          const aligned = [...p.querySelectorAll('tbody tr:last-child td')].map(cell => {
+            const style = getComputedStyle(cell), grid = getComputedStyle(cell,'::after');
+            const width = parseFloat(grid.width) + parseFloat(grid.borderRightWidth);
+            return style.overflow === 'visible' && grid.pointerEvents === 'none'
+              && grid.backgroundImage.includes('repeating-linear-gradient')
+              && Math.abs(width - cell.getBoundingClientRect().width) < 1;
+          });
           const r=v.containerEl.getBoundingClientRect();p.scrollTop=0;
-          return{overflow:p.scrollWidth-p.clientWidth,width:p.clientWidth,bar:getComputedStyle(s,'::before').color,
+          return{aligned,overflow:p.scrollWidth-p.clientWidth,width:p.clientWidth,bar:getComputedStyle(s,'::before').color,
             gradient:getComputedStyle(s,'::before').backgroundImage.includes('linear-gradient('),
             ink:getComputedStyle(p).getPropertyValue('--oc-ink').trim(),surface:getComputedStyle(p).getPropertyValue('--oc-surface').trim(),
             headings:[...p.querySelectorAll('h1,h2,h3,.cm-header-1,.cm-header-2,.cm-header-3')].map(e=>getComputedStyle(e).color),
@@ -55,6 +62,7 @@ try {
         assert.equal(state.ink,dark?'#e7edf5':'#1d2127');
         assert.equal(state.surface,dark?'#1c2736':'#fff');
         assert.equal(state.bar,'rgb(255, 255, 255)');
+        if(type==='spreadsheet') assert.ok(state.aligned.length && state.aligned.every(Boolean),JSON.stringify(state));
         assert.ok(state.gradient,JSON.stringify({dark,mode,width,type,...state}));
         for(const fg of state.headings)assert.ok(contrast(fg,dark?'#1c2736':'#ffffff')>=4.5,JSON.stringify({dark,mode,width,type,fg}));
         checks.push(`${dark?'dark':'light'} / ${mode} / ${width}px / ${type}: fits, readable surfaces and colored header`);
