@@ -1,4 +1,4 @@
-/* Office Mock 1.0.1 | MIT | David Hurtado
+/* Office Mock 1.0.2 | MIT | David Hurtado
 Third-party icon licenses: THIRD_PARTY_NOTICES.md. No remote resources or runtime scripts. */
 
 /* MIT License
@@ -740,7 +740,7 @@ button:focus-visible {
   background: var(--oc-appbar) left center / 360px 48px no-repeat,
               var(--oc-right) right 8px center / 156px 48px no-repeat,
               var(--oc-search) center center / 300px 48px no-repeat,
-              linear-gradient(105deg, var(--oc-deep), var(--oc-brand));
+              linear-gradient(105deg, var(--oc-deep), var(--oc-brand)) var(--oc-deep);
   border-bottom: 1px solid #ffffff26;
   box-shadow: inset 0 1px #ffffff12;
 }
@@ -1030,14 +1030,6 @@ button:focus-visible {
   --oc-sheets: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22700%22%20height%3D%2236%22%20viewBox%3D%220%200%20700%2036%22%3E%3Csvg%20x%3D%2216%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012h14%22%2F%3E%3Cpath%20d%3D%22M12%205v14%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%2246%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%205h16%22%2F%3E%3Cpath%20d%3D%22M4%2012h16%22%2F%3E%3Cpath%20d%3D%22M4%2019h16%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%2278%22%20y%3D%220%22%20width%3D%2296%22%20height%3D%2235%22%20rx%3D%220%22%20fill%3D%22%231c2736%22%2F%3E%3Crect%20x%3D%2290%22%20y%3D%2232%22%20width%3D%2272%22%20height%3D%223%22%20rx%3D%221%22%20fill%3D%22%237dd5a0%22%2F%3E%3C%2Fsvg%3E");
 }
 
-@container office-clean (max-width: 1100px) {
-.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer::before {
-  background-image: var(--oc-appbar), var(--oc-right);
-  background-size: 360px 48px, 132px 48px;
-  background-position: left center, right 12px center;
-}
-}
-
 @container office-clean (max-width: 760px) {
 .markdown-preview-view:where(.office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) h1 {
   font-size: 28px;
@@ -1059,12 +1051,6 @@ button:focus-visible {
 }
 
 @container office-clean (max-width: 420px) {
-.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer::before {
-  background-image: var(--oc-appbar);
-  background-position: left center;
-  background-size: 360px 48px;
-}
-
 .markdown-preview-view.office-email:where(:not(.office-demo)) .el-h1 + .el-blockquote blockquote {
   padding-left: 0;
 }
@@ -1567,14 +1553,6 @@ button:focus-visible {
   --oc-calendar: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2252%22%20height%3D%2256%22%20viewBox%3D%220%200%2052%2056%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2250%22%20height%3D%2254%22%20rx%3D%226%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23566b84%22%2F%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2250%22%20height%3D%2216%22%20rx%3D%223%22%20fill%3D%22%23c6adff%22%2F%3E%3Csvg%20x%3D%2214%22%20y%3D%2223%22%20width%3D%2225%22%20height%3D%2225%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23c6adff%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%202v3%22%2F%3E%3Cpath%20d%3D%22M16%202v3%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M3%209h18%22%2F%3E%3C%2Fsvg%3E%3C%2Fsvg%3E");
 }
 
-@container office-clean (max-width: 1100px) {
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
-  background-image: var(--oc-appbar), var(--oc-right);
-  background-position: left center, right 12px center;
-  background-size: 360px 48px, 132px 48px;
-}
-}
-
 @container office-clean (max-width: 760px) {
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::after {
   background-image: var(--oc-toolbar-small);
@@ -1596,14 +1574,6 @@ button:focus-visible {
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] {
   width: 100%;
   padding-inline: 8px;
-}
-}
-
-@container office-clean (max-width: 420px) {
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
-  background-image: var(--oc-appbar);
-  background-position: left center;
-  background-size: 360px 48px;
 }
 }
 
@@ -1725,25 +1695,20 @@ button:focus-visible {
   background: linear-gradient(110deg, var(--oc-soft), #1c2736 85%);
 }
 
-@container office-clean (max-width: 900px) {
+/* Hide only the decorative SVG layers. Keep the header gradient at every width. */
+@container office-clean (max-width: 1100px) {
 .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
-  background-image: var(--oc-appbar), var(--oc-right), linear-gradient(105deg, var(--oc-deep), var(--oc-brand));
-  background-position: left center, right 8px center, center;
-  background-size: 360px 48px, 156px 48px, auto;
+  --oc-search: none;
 }
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
-  background-image: var(--oc-appbar), var(--oc-right), linear-gradient(105deg, var(--oc-deep), var(--oc-brand));
-  background-position: left center, right 8px center, center;
-  background-size: 360px 48px, 156px 48px, auto;
+  --oc-search: none;
 }
 }
 
 @container office-clean (max-width: 420px) {
 .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
-  background-image: var(--oc-appbar), linear-gradient(105deg, var(--oc-deep), var(--oc-brand));
-  background-position: left center, center;
-  background-size: 360px 48px, auto;
+  --oc-right: none;
 }
 
 .markdown-preview-view.office-email:where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote {
@@ -1751,9 +1716,7 @@ button:focus-visible {
 }
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
-  background-image: var(--oc-appbar), linear-gradient(105deg, var(--oc-deep), var(--oc-brand));
-  background-position: left center, center;
-  background-size: 360px 48px, auto;
+  --oc-right: none;
 }
 }
 
@@ -1914,7 +1877,7 @@ button:focus-visible {
   background: var(--oc-appbar) left center / 360px 48px no-repeat,
               var(--oc-right) right 8px center / 156px 48px no-repeat,
               var(--oc-search) center center / 300px 48px no-repeat,
-              linear-gradient(105deg, var(--oc-deep), var(--oc-brand));
+              linear-gradient(105deg, var(--oc-deep), var(--oc-brand)) var(--oc-deep);
   border-bottom: 1px solid #ffffff26;
   box-shadow: inset 0 1px #ffffff12;
 }
