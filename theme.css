@@ -1,4 +1,4 @@
-/* Office Mock 1.0.4 | MIT | David Hurtado
+/* Office Mock 1.0.5 | MIT | David Hurtado
 Third-party icon licenses: THIRD_PARTY_NOTICES.md. No remote resources or runtime scripts. */
 
 /* MIT License
@@ -495,7 +495,7 @@ button:focus-visible {
 }
 
 .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-spreadsheet {
-  --oc-formula: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221400%22%20height%3D%2240%22%20viewBox%3D%220%200%201400%2040%22%3E%3Crect%20x%3D%2212%22%20y%3D%226%22%20width%3D%2290%22%20height%3D%2228%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%2282%22%20y%3D%2213%22%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22120%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%206%206%2018%22%2F%3E%3Cpath%20d%3D%22m6%206%2012%2012%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22148%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22212%22%20y%3D%227%22%20width%3D%221%22%20height%3D%2226%22%20rx%3D%220%22%20fill%3D%22%23e0e3e8%22%2F%3E%3C%2Fsvg%3E");
+  --oc-formula: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221400%22%20height%3D%2240%22%20viewBox%3D%220%200%201400%2040%22%3E%3Crect%20x%3D%2212%22%20y%3D%226%22%20width%3D%2290%22%20height%3D%2228%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%2282%22%20y%3D%2213%22%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22120%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%206%206%2018%22%2F%3E%3Cpath%20d%3D%22m6%206%2012%2012%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22148%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22212%22%20y%3D%227%22%20width%3D%221%22%20height%3D%2226%22%20rx%3D%220%22%20fill%3D%22%23e0e3e8%22%2F%3E%3Cpath%20d%3D%22M183%2029q3%200%204-5l2-10q1-4%205-2m-9%205h8m0%201%206%208m-7%200%208-8%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E");
   --oc-sheets: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22700%22%20height%3D%2236%22%20viewBox%3D%220%200%20700%2036%22%3E%3Csvg%20x%3D%2216%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012h14%22%2F%3E%3Cpath%20d%3D%22M12%205v14%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%2246%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%205h16%22%2F%3E%3Cpath%20d%3D%22M4%2012h16%22%2F%3E%3Cpath%20d%3D%22M4%2019h16%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%2278%22%20y%3D%220%22%20width%3D%2296%22%20height%3D%2235%22%20rx%3D%220%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%2290%22%20y%3D%2232%22%20width%3D%2272%22%20height%3D%223%22%20rx%3D%221%22%20fill%3D%22%231f7a4a%22%2F%3E%3C%2Fsvg%3E");
 }
 
@@ -674,28 +674,22 @@ button:focus-visible {
   text-align: center;
 }
 
-.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) h1 {
-  font-size: 18px;
-  line-height: 26px;
-}
-
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) table {
   position: relative;
   min-width: 100%;
   border-collapse: separate;
   border-spacing: 0;
   margin: 0;
-  counter-reset: oc-row;
   font: 400 var(--font-text-size)/var(--line-height-normal) var(--oc-font);
   font-variant-numeric: tabular-nums;
 }
-
-/* Documento: márgenes y tipografía de página; contenido Markdown directo. */
 
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) tr {
   counter-increment: oc-row;
   counter-reset: oc-col;
 }
+
+/* Documento: márgenes y tipografía de página; contenido Markdown directo. */
 
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) :is(th, td) {
   position: relative;
@@ -873,8 +867,6 @@ button:focus-visible {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Hoja: las letras, filas vacías, fórmulas y pestañas se dibujan desde CSS. */
-
 .markdown-preview-view:where(.office-email, .office-meeting, .office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer > [class^="el-"] {
   width: calc(100% - 48px);
   max-width: 1120px;
@@ -883,6 +875,8 @@ button:focus-visible {
   background: var(--oc-surface);
   box-shadow: none;
 }
+
+/* One sheet per note. The toolbar and tab belong to the pane, not a table. */
 
 .markdown-preview-view:where(.office-email, .office-meeting, .office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer > .el-h1 {
   padding-top: 28px;
@@ -920,13 +914,16 @@ button:focus-visible {
   padding-top: 20px;
 }
 
-.markdown-preview-view.office-spreadsheet:where(:not(.office-demo))>.markdown-preview-sizer {
-  padding-top: calc(48px + var(--oc-toolbar-height));
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer {
+  padding-top: calc(48px + var(--oc-toolbar-height) + 40px);
+  counter-reset: oc-row;
 }
+
+/* Text spans the available width like a merged cell. */
 
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) .el-table {
   position: relative;
-  padding: 66px 0 calc(36px + var(--oc-blank-height));
+  padding: 26px 0 var(--oc-blank-height);
   margin: 0;
   overflow-x: auto;
   background: var(--oc-surface);
@@ -985,11 +982,9 @@ button:focus-visible {
 }
 
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) .el-table {
-  --oc-blank-height: calc(12 * 28px);
+  --oc-blank-height: 0px;
   --oc-grid-line: #dde1e6;
 }
-
-/* El pie nativo solo sirve de anclaje para una barra decorativa CSS. */
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-document, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) {
   --oc-accent: #2f4fae;
@@ -1024,6 +1019,157 @@ button:focus-visible {
   --oc-soft: #203e33;
   --oc-toolbar: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221400%22%20height%3D%2292%22%20viewBox%3D%220%200%201400%2092%22%3E%3Crect%20x%3D%2297%22%20y%3D%2232%22%20width%3D%2234%22%20height%3D%223%22%20rx%3D%221%22%20fill%3D%22%237dd5a0%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2240%22%20width%3D%221376%22%20height%3D%2244%22%20rx%3D%228%22%20fill%3D%22%23243246%22%2F%3E%3Csvg%20x%3D%2226%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%2014%204%209l5-5%22%2F%3E%3Cpath%20d%3D%22M4%209h10.5a5.5%205.5%200%200%201%205.5%205.5a5.5%205.5%200%200%201-5.5%205.5H11%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%2262%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m15%2014%205-5-5-5%22%2F%3E%3Cpath%20d%3D%22M20%209H9.5A5.5%205.5%200%200%200%204%2014.5A5.5%205.5%200%200%200%209.5%2020H13%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%2294%22%20y%3D%2249%22%20width%3D%221%22%20height%3D%2226%22%20rx%3D%220%22%20fill%3D%22%23566b84%22%2F%3E%3Crect%20x%3D%22110%22%20y%3D%2247%22%20width%3D%22146%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%22232%22%20y%3D%2255%22%20width%3D%2214%22%20height%3D%2214%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22264%22%20y%3D%2247%22%20width%3D%2254%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%22298%22%20y%3D%2255%22%20width%3D%2214%22%20height%3D%2214%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22331%22%20y%3D%2247%22%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%23e3ebf8%22%2F%3E%3Csvg%20x%3D%22336%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2012h9a4%204%200%200%201%200%208H7a1%201%200%200%201-1-1V5a1%201%200%200%201%201-1h7a4%204%200%200%201%200%208%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22370%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cline%20x1%3D%2219%22%20x2%3D%2210%22%20y1%3D%224%22%20y2%3D%224%22%2F%3E%3Cline%20x1%3D%2214%22%20x2%3D%225%22%20y1%3D%2220%22%20y2%3D%2220%22%2F%3E%3Cline%20x1%3D%2215%22%20x2%3D%229%22%20y1%3D%224%22%20y2%3D%2220%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22404%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%204v6a6%206%200%200%200%2012%200V4%22%2F%3E%3Cline%20x1%3D%224%22%20x2%3D%2220%22%20y1%3D%2220%22%20y2%3D%2220%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22438%22%20y%3D%2251%22%20width%3D%221%22%20height%3D%2222%22%20rx%3D%220%22%20fill%3D%22%23566b84%22%2F%3E%3Csvg%20x%3D%22456%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2020h16%22%2F%3E%3Cpath%20d%3D%22m6%2016%206-12%206%2012%22%2F%3E%3Cpath%20d%3D%22M8%2012h8%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22490%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m9%2011-6%206v3h9l3-3%22%2F%3E%3Cpath%20d%3D%22m22%2012-4.6%204.6a2%202%200%200%201-2.8%200l-5.2-5.2a2%202%200%200%201%200-2.8L14%204%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22524%22%20y%3D%2251%22%20width%3D%221%22%20height%3D%2222%22%20rx%3D%220%22%20fill%3D%22%23566b84%22%2F%3E%3Csvg%20x%3D%22542%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h.01%22%2F%3E%3Cpath%20d%3D%22M3%2012h.01%22%2F%3E%3Cpath%20d%3D%22M3%2019h.01%22%2F%3E%3Cpath%20d%3D%22M8%205h13%22%2F%3E%3Cpath%20d%3D%22M8%2012h13%22%2F%3E%3Cpath%20d%3D%22M8%2019h13%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22576%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M11%205h10%22%2F%3E%3Cpath%20d%3D%22M11%2012h10%22%2F%3E%3Cpath%20d%3D%22M11%2019h10%22%2F%3E%3Cpath%20d%3D%22M4%204h1v5%22%2F%3E%3Cpath%20d%3D%22M4%209h2%22%2F%3E%3Cpath%20d%3D%22M6.5%2020H3.4c0-1%202.6-1.925%202.6-3.5a1.5%201.5%200%200%200-2.6-1.02%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22610%22%20y%3D%2251%22%20width%3D%221%22%20height%3D%2222%22%20rx%3D%220%22%20fill%3D%22%23566b84%22%2F%3E%3Csvg%20x%3D%22628%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%205H3%22%2F%3E%3Cpath%20d%3D%22M15%2012H3%22%2F%3E%3Cpath%20d%3D%22M17%2019H3%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22662%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%205H3%22%2F%3E%3Cpath%20d%3D%22M17%2012H7%22%2F%3E%3Cpath%20d%3D%22M19%2019H5%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22696%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%205H3%22%2F%3E%3Cpath%20d%3D%22M21%2012H9%22%2F%3E%3Cpath%20d%3D%22M21%2019H7%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22730%22%20y%3D%2251%22%20width%3D%221%22%20height%3D%2222%22%20rx%3D%220%22%20fill%3D%22%23566b84%22%2F%3E%3Csvg%20x%3D%22748%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2010h12%22%2F%3E%3Cpath%20d%3D%22M4%2014h9%22%2F%3E%3Cpath%20d%3D%22M19%206a7.7%207.7%200%200%200-5.2-2A7.9%207.9%200%200%200%206%2012c0%204.4%203.5%208%207.8%208%202%200%203.8-.8%205.2-2%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22782%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cline%20x1%3D%2219%22%20x2%3D%225%22%20y1%3D%225%22%20y2%3D%2219%22%2F%3E%3Ccircle%20cx%3D%226.5%22%20cy%3D%226.5%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%2217.5%22%20r%3D%222.5%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22816%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%207V5a1%201%200%200%200-1-1H6.5a.5.5%200%200%200-.4.8l4.5%206a2%202%200%200%201%200%202.4l-4.5%206a.5.5%200%200%200%20.4.8H17a1%201%200%200%200%201-1v-2%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22850%22%20y%3D%2251%22%20width%3D%221%22%20height%3D%2222%22%20rx%3D%220%22%20fill%3D%22%23566b84%22%2F%3E%3Csvg%20x%3D%22868%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m21%2016-4%204-4-4%22%2F%3E%3Cpath%20d%3D%22M17%2020V4%22%2F%3E%3Cpath%20d%3D%22m3%208%204-4%204%204%22%2F%3E%3Cpath%20d%3D%22M7%204v16%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22902%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%2020a1%201%200%200%200%20.553.895l2%201A1%201%200%200%200%2014%2021v-7a2%202%200%200%201%20.517-1.341L21.74%204.67A1%201%200%200%200%2021%203H3a1%201%200%200%200-.742%201.67l7.225%207.989A2%202%200%200%201%2010%2014z%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22936%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%203v18%22%2F%3E%3Crect%20width%3D%2218%22%20height%3D%2218%22%20x%3D%223%22%20y%3D%223%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M3%209h18%22%2F%3E%3Cpath%20d%3D%22M3%2015h18%22%2F%3E%3C%2Fsvg%3E%3C%2Fsvg%3E");
   --oc-toolbar-small: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22760%22%20height%3D%2292%22%20viewBox%3D%220%200%20760%2092%22%3E%3Crect%20x%3D%2297%22%20y%3D%2232%22%20width%3D%2234%22%20height%3D%223%22%20rx%3D%221%22%20fill%3D%22%237dd5a0%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2240%22%20width%3D%22720%22%20height%3D%2244%22%20rx%3D%228%22%20fill%3D%22%23243246%22%2F%3E%3Csvg%20x%3D%2226%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%2014%204%209l5-5%22%2F%3E%3Cpath%20d%3D%22M4%209h10.5a5.5%205.5%200%200%201%205.5%205.5a5.5%205.5%200%200%201-5.5%205.5H11%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%2262%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m15%2014%205-5-5-5%22%2F%3E%3Cpath%20d%3D%22M20%209H9.5A5.5%205.5%200%200%200%204%2014.5A5.5%205.5%200%200%200%209.5%2020H13%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%2294%22%20y%3D%2249%22%20width%3D%221%22%20height%3D%2226%22%20rx%3D%220%22%20fill%3D%22%23566b84%22%2F%3E%3Crect%20x%3D%22110%22%20y%3D%2247%22%20width%3D%22146%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%22232%22%20y%3D%2255%22%20width%3D%2214%22%20height%3D%2214%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22264%22%20y%3D%2247%22%20width%3D%2254%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%22298%22%20y%3D%2255%22%20width%3D%2214%22%20height%3D%2214%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22331%22%20y%3D%2247%22%20width%3D%2230%22%20height%3D%2230%22%20rx%3D%224%22%20fill%3D%22%23e3ebf8%22%2F%3E%3Csvg%20x%3D%22336%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2012h9a4%204%200%200%201%200%208H7a1%201%200%200%201-1-1V5a1%201%200%200%201%201-1h7a4%204%200%200%201%200%208%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22370%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cline%20x1%3D%2219%22%20x2%3D%2210%22%20y1%3D%224%22%20y2%3D%224%22%2F%3E%3Cline%20x1%3D%2214%22%20x2%3D%225%22%20y1%3D%2220%22%20y2%3D%2220%22%2F%3E%3Cline%20x1%3D%2215%22%20x2%3D%229%22%20y1%3D%224%22%20y2%3D%2220%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22404%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%204v6a6%206%200%200%200%2012%200V4%22%2F%3E%3Cline%20x1%3D%224%22%20x2%3D%2220%22%20y1%3D%2220%22%20y2%3D%2220%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22438%22%20y%3D%2251%22%20width%3D%221%22%20height%3D%2222%22%20rx%3D%220%22%20fill%3D%22%23566b84%22%2F%3E%3Csvg%20x%3D%22456%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2020h16%22%2F%3E%3Cpath%20d%3D%22m6%2016%206-12%206%2012%22%2F%3E%3Cpath%20d%3D%22M8%2012h8%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22490%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m9%2011-6%206v3h9l3-3%22%2F%3E%3Cpath%20d%3D%22m22%2012-4.6%204.6a2%202%200%200%201-2.8%200l-5.2-5.2a2%202%200%200%201%200-2.8L14%204%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22524%22%20y%3D%2251%22%20width%3D%221%22%20height%3D%2222%22%20rx%3D%220%22%20fill%3D%22%23566b84%22%2F%3E%3Csvg%20x%3D%22542%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h.01%22%2F%3E%3Cpath%20d%3D%22M3%2012h.01%22%2F%3E%3Cpath%20d%3D%22M3%2019h.01%22%2F%3E%3Cpath%20d%3D%22M8%205h13%22%2F%3E%3Cpath%20d%3D%22M8%2012h13%22%2F%3E%3Cpath%20d%3D%22M8%2019h13%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22576%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M11%205h10%22%2F%3E%3Cpath%20d%3D%22M11%2012h10%22%2F%3E%3Cpath%20d%3D%22M11%2019h10%22%2F%3E%3Cpath%20d%3D%22M4%204h1v5%22%2F%3E%3Cpath%20d%3D%22M4%209h2%22%2F%3E%3Cpath%20d%3D%22M6.5%2020H3.4c0-1%202.6-1.925%202.6-3.5a1.5%201.5%200%200%200-2.6-1.02%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22610%22%20y%3D%2251%22%20width%3D%221%22%20height%3D%2222%22%20rx%3D%220%22%20fill%3D%22%23566b84%22%2F%3E%3Csvg%20x%3D%22628%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%205H3%22%2F%3E%3Cpath%20d%3D%22M15%2012H3%22%2F%3E%3Cpath%20d%3D%22M17%2019H3%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22662%22%20y%3D%2253%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23e7edf5%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%205H3%22%2F%3E%3Cpath%20d%3D%22M17%2012H7%22%2F%3E%3Cpath%20d%3D%22M19%2019H5%22%2F%3E%3C%2Fsvg%3E%3C%2Fsvg%3E");
+}
+
+/* Align the native widget, whose drag handles extend beyond the text area. */
+
+.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-spreadsheet {
+  --oc-formula: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221400%22%20height%3D%2240%22%20viewBox%3D%220%200%201400%2040%22%3E%3Crect%20x%3D%2212%22%20y%3D%226%22%20width%3D%2290%22%20height%3D%2228%22%20rx%3D%224%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%2282%22%20y%3D%2213%22%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22120%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%206%206%2018%22%2F%3E%3Cpath%20d%3D%22m6%206%2012%2012%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22148%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22212%22%20y%3D%227%22%20width%3D%221%22%20height%3D%2226%22%20rx%3D%220%22%20fill%3D%22%2334465e%22%2F%3E%3Cpath%20d%3D%22M183%2029q3%200%204-5l2-10q1-4%205-2m-9%205h8m0%201%206%208m-7%200%208-8%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E");
+  --oc-sheets: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22700%22%20height%3D%2236%22%20viewBox%3D%220%200%20700%2036%22%3E%3Csvg%20x%3D%2216%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012h14%22%2F%3E%3Cpath%20d%3D%22M12%205v14%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%2246%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%205h16%22%2F%3E%3Cpath%20d%3D%22M4%2012h16%22%2F%3E%3Cpath%20d%3D%22M4%2019h16%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%2278%22%20y%3D%220%22%20width%3D%2296%22%20height%3D%2235%22%20rx%3D%220%22%20fill%3D%22%231c2736%22%2F%3E%3Crect%20x%3D%2290%22%20y%3D%2232%22%20width%3D%2272%22%20height%3D%223%22%20rx%3D%221%22%20fill%3D%22%237dd5a0%22%2F%3E%3C%2Fsvg%3E");
+}
+
+.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-email {
+  --oc-person: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2244%22%20height%3D%2244%22%20viewBox%3D%220%200%2044%2044%22%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2222%22%20fill%3D%22%238fb9ff%22%2F%3E%3Csvg%20x%3D%2212%22%20y%3D%2212%22%20width%3D%2220%22%20height%3D%2220%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%231c2736%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%2021v-2a4%204%200%200%200-4-4H9a4%204%200%200%200-4%204v2%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%227%22%20r%3D%224%22%2F%3E%3C%2Fsvg%3E%3C%2Fsvg%3E");
+}
+
+/* Only the first table needs column letters and a selection outline. */
+
+.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-meeting {
+  --oc-calendar: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2252%22%20height%3D%2256%22%20viewBox%3D%220%200%2052%2056%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2250%22%20height%3D%2254%22%20rx%3D%226%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23566b84%22%2F%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2250%22%20height%3D%2216%22%20rx%3D%223%22%20fill%3D%22%23c6adff%22%2F%3E%3Csvg%20x%3D%2214%22%20y%3D%2223%22%20width%3D%2225%22%20height%3D%2225%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23c6adff%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%202v3%22%2F%3E%3Cpath%20d%3D%22M16%202v3%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M3%209h18%22%2F%3E%3C%2Fsvg%3E%3C%2Fsvg%3E");
+}
+
+.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer {
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1'%20height%3D'1'%3E%3Cpath%20fill%3D'%231c2736'%20d%3D'M0%200h1v1H0z'%2F%3E%3C%2Fsvg%3E");
+}
+
+.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-email {
+  --oc-accent: #8fb9ff;
+  --oc-soft: #253b59;
+  --oc-color-ribbon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221180%22%20height%3D%2292%22%20viewBox%3D%220%200%201180%2092%22%3E%3Crect%20x%3D%228%22%20y%3D%2240%22%20width%3D%221164%22%20height%3D%2246%22%20rx%3D%228%22%20fill%3D%22%23253b59%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%22124%22%20y%3D%2234%22%20width%3D%2262%22%20height%3D%223%22%20rx%3D%221.5%22%20fill%3D%22%238fb9ff%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2245%22%20width%3D%22102%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%231c2736%22%20stroke%3D%22%238fb9ff40%22%2F%3E%3Cg%20transform%3D%22translate(18%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%238fb9ff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m9%205-6%206%206%206M3%2011h10a7%207%200%200%201%207%207%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(122%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%238fb9ff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m7%205-6%206%206%206m6-12-6%206%206%206M7%2011h7a7%207%200%200%201%207%207%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(226%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%238fb9ff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m15%205%206%206-6%206M21%2011H11a7%207%200%200%200-7%207%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(330%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%238fb9ff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%225%22%20rx%3D%221%22%2F%3E%3Cpath%20d%3D%22M5%208v13h14V8M10%2012h4%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(434%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%23f29aa4%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%206h18M9%206V3h6v3M5%206l1%2015h12l1-15M10%2010v7M14%2010v7%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-meeting {
+  --oc-accent: #c6adff;
+  --oc-soft: #382e50;
+  --oc-color-ribbon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221180%22%20height%3D%2292%22%20viewBox%3D%220%200%201180%2092%22%3E%3Crect%20x%3D%228%22%20y%3D%2240%22%20width%3D%221164%22%20height%3D%2246%22%20rx%3D%228%22%20fill%3D%22%23382e50%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%22124%22%20y%3D%2234%22%20width%3D%2264%22%20height%3D%223%22%20rx%3D%221.5%22%20fill%3D%22%23c6adff%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2245%22%20width%3D%22102%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23c6adff40%22%2F%3E%3Cg%20transform%3D%22translate(18%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m4%2012%205%205L20%206%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(122%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%23e6c779%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22%2F%3E%3Cpath%20d%3D%22M12%207v5l3%202%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(226%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%23f29aa4%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%206%2012%2012M6%2018%2018%206%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(330%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%23c6adff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%225%22%20width%3D%2218%22%20height%3D%2216%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M16%203v4M8%203v4M3%2011h18M8%2015h2M14%2015h2M8%2018h2%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(434%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%23c6adff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m15%205%206%206-6%206M21%2011H11a7%207%200%200%200-7%207%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
+}
+
+.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-spreadsheet {
+  --oc-accent: #7dd5a0;
+  --oc-soft: #203e33;
+  --oc-color-ribbon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221180%22%20height%3D%2292%22%20viewBox%3D%220%200%201180%2092%22%3E%3Crect%20x%3D%228%22%20y%3D%2240%22%20width%3D%221164%22%20height%3D%2246%22%20rx%3D%228%22%20fill%3D%22%23203e33%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%22124%22%20y%3D%2234%22%20width%3D%2244%22%20height%3D%223%22%20rx%3D%221.5%22%20fill%3D%22%237dd5a0%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%22164%22%20y%3D%2247%22%20width%3D%2234%22%20height%3D%2232%22%20rx%3D%225%22%20fill%3D%22%231c2736%22%20stroke%3D%22%237dd5a040%22%2F%3E%3Cg%20transform%3D%22translate(20%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%2214%22%20height%3D%2216%22%20rx%3D%222%22%2F%3E%3Crect%20x%3D%229%22%20y%3D%222%22%20width%3D%226%22%20height%3D%225%22%20rx%3D%221%22%2F%3E%3Cpath%20d%3D%22M9%2012h6M9%2016h5%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(72%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2010h11a6%206%200%200%201%200%2012M3%2010l5-5M3%2010l5%205%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(110%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%2010H10a6%206%200%200%200%200%2012M21%2010l-5-5M21%2010l-5%205%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(172%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2012h9a4%204%200%200%201%200%208H6V4h8a4%204%200%200%201%200%208%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(210%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%204H9M15%2020H5M15%204%209%2020%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(248%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%203v7a6%206%200%200%200%2012%200V3M4%2021h16%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(286%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%23f29aa4%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%2017%206-14%206%2014M8%2012h8M4%2022h16%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(324%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%23e6c779%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m9%2011%206-8%206%205-7%208-5-5ZM9%2011l-4%206%205%204%204-5M3%2022h8%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(390%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%206h12M9%2012h12M9%2018h12M3%206h.01M3%2012h.01M3%2018h.01%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(428%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h18M3%2010h12M3%2015h18M3%2020h12%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(466%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h18M6%2010h12M3%2015h18M6%2020h12%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(504%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h18M9%2010h12M3%2015h18M9%2020h12%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(570%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%221.5%22%2F%3E%3Cpath%20d%3D%22m21%2015-5-5L5%2021%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(608%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M3%209h18M3%2015h18M9%203v18%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(646%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m10%2013%204-4M8%2016l-2%202a4%204%200%200%201-6-6l5-5a4%204%200%200%201%206%200M16%208l2-2a4%204%200%200%201%206%206l-5%205a4%204%200%200%201-6%200%22%20transform%3D%22translate(1%200)%20scale(.9)%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(710%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%205a8%208%200%201%200%200%2014M3%2010h12M3%2014h10%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(748%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m19%205-14%2014%22%2F%3E%3Ccircle%20cx%3D%226.5%22%20cy%3D%226.5%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%2217.5%22%20r%3D%222.5%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(786%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%204H5l7%208-7%208h14%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(850%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%203v18m-4-4%204%204%204-4M14%205h7M14%2010h5M14%2015h3%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(888%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%204h18l-7%208v7l-4%202v-9Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(926%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%23efb47a%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%203v18h18M7%2016v-4M12%2016V8M17%2016V5%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M154%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M370%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M550%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M690%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M832%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3C%2Fsvg%3E");
+}
+
+/* Extend the grid only when the table ends the note. */
+
+.markdown-preview-view:where(.office-email, .office-meeting):where(:not(.office-demo)) .el-h1 + .el-blockquote blockquote {
+  border: 0;
+  padding: 0;
+  color: var(--oc-ink);
+  font-size: 14px;
+  line-height: 23px;
+}
+
+.markdown-preview-view:where(.office-email, .office-meeting):where(:not(.office-demo)) .el-h1 + .el-blockquote strong {
+  color: var(--oc-muted);
+}
+
+.markdown-preview-view.office-email:where(:not(.office-demo)) .el-hr hr {
+  width: 320px;
+  max-width: 100%;
+  margin: 0;
+  height: 1px;
+  border: 0;
+  background: var(--oc-line);
+}
+
+.markdown-preview-view.office-meeting:where(:not(.office-demo)) .el-h1 h1 {
+  position: relative;
+  padding-left: 72px;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+}
+
+.markdown-preview-view:where(.office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) .el-h1 + .el-p p {
+  color: var(--oc-muted);
+  font-size: 15px;
+  line-height: 23px;
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer::after {
+  height: 132px;
+  background: var(--oc-color-ribbon) left top / 1180px 92px no-repeat,
+              var(--oc-formula) left 92px / 1400px 40px no-repeat var(--oc-surface);
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--oc-accent);
+  font: 600 var(--font-text-size)/1.45 var(--oc-font);
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer h1 {
+  font-size: 1.15em;
+}
+
+.markdown-preview-view:where(.office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer>.mod-footer::before {
+  content: "Lectura     ·     Español (España)";
+  display: block;
+  height: 28px;
+  padding: 4px 16px;
+  border-top: 1px solid var(--oc-line);
+  background: var(--oc-alt);
+  color: var(--oc-muted);
+  font: 400 13px/20px var(--oc-font);
+}
+
+.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer>.mod-footer::before {
+  font-family: var(--oc-interface-font);
+}
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) *::before {
+  box-sizing: border-box;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) *::after {
+  box-sizing: border-box;
+}
+
+.theme-dark .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) :is(th, td) {
+  border-right: 1px solid #34465e;
+  border-bottom: 1px solid #34465e;
+}
+
+.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
+  border-bottom: 1px solid #1c273626;
+  box-shadow: inset 0 1px #1c273612;
+}
+
+/* El pie nativo solo sirve de anclaje para una barra decorativa CSS. */
+
+.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::after {
+  border-bottom: 1px solid color-mix(in srgb, var(--oc-accent) 22%, #1c2736);
+}
+
+.markdown-preview-view.office-meeting:where(:not(.office-demo)) .el-h1 h1::before {
+  display: block;
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 52px;
+  height: 56px;
+  background: var(--oc-calendar) center / contain no-repeat;
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) thead th:first-child {
+  outline: 2px solid var(--oc-accent);
+  outline-offset: -2px;
+  z-index: 1;
+}
+
+.theme-dark .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) tr::before {
+  border-bottom: 1px solid #34465e;
 }
 
 @container office-clean (max-width: 760px) {
@@ -1072,170 +1218,6 @@ button:focus-visible {
 .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer>.mod-footer {
   display: none;
 }
-}
-
-.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-spreadsheet {
-  --oc-formula: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221400%22%20height%3D%2240%22%20viewBox%3D%220%200%201400%2040%22%3E%3Crect%20x%3D%2212%22%20y%3D%226%22%20width%3D%2290%22%20height%3D%2228%22%20rx%3D%224%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%2282%22%20y%3D%2213%22%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22120%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%206%206%2018%22%2F%3E%3Cpath%20d%3D%22m6%206%2012%2012%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22148%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22212%22%20y%3D%227%22%20width%3D%221%22%20height%3D%2226%22%20rx%3D%220%22%20fill%3D%22%2334465e%22%2F%3E%3C%2Fsvg%3E");
-  --oc-sheets: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22700%22%20height%3D%2236%22%20viewBox%3D%220%200%20700%2036%22%3E%3Csvg%20x%3D%2216%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012h14%22%2F%3E%3Cpath%20d%3D%22M12%205v14%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%2246%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%205h16%22%2F%3E%3Cpath%20d%3D%22M4%2012h16%22%2F%3E%3Cpath%20d%3D%22M4%2019h16%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%2278%22%20y%3D%220%22%20width%3D%2296%22%20height%3D%2235%22%20rx%3D%220%22%20fill%3D%22%231c2736%22%2F%3E%3Crect%20x%3D%2290%22%20y%3D%2232%22%20width%3D%2272%22%20height%3D%223%22%20rx%3D%221%22%20fill%3D%22%237dd5a0%22%2F%3E%3C%2Fsvg%3E");
-}
-
-.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-email {
-  --oc-person: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2244%22%20height%3D%2244%22%20viewBox%3D%220%200%2044%2044%22%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2222%22%20fill%3D%22%238fb9ff%22%2F%3E%3Csvg%20x%3D%2212%22%20y%3D%2212%22%20width%3D%2220%22%20height%3D%2220%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%231c2736%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%2021v-2a4%204%200%200%200-4-4H9a4%204%200%200%200-4%204v2%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%227%22%20r%3D%224%22%2F%3E%3C%2Fsvg%3E%3C%2Fsvg%3E");
-}
-
-.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-meeting {
-  --oc-calendar: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2252%22%20height%3D%2256%22%20viewBox%3D%220%200%2052%2056%22%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2250%22%20height%3D%2254%22%20rx%3D%226%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23566b84%22%2F%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2250%22%20height%3D%2216%22%20rx%3D%223%22%20fill%3D%22%23c6adff%22%2F%3E%3Csvg%20x%3D%2214%22%20y%3D%2223%22%20width%3D%2225%22%20height%3D%2225%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23c6adff%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%202v3%22%2F%3E%3Cpath%20d%3D%22M16%202v3%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M3%209h18%22%2F%3E%3C%2Fsvg%3E%3C%2Fsvg%3E");
-}
-
-.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer {
-  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'1'%20height%3D'1'%3E%3Cpath%20fill%3D'%231c2736'%20d%3D'M0%200h1v1H0z'%2F%3E%3C%2Fsvg%3E");
-}
-
-.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-email {
-  --oc-accent: #8fb9ff;
-  --oc-soft: #253b59;
-  --oc-color-ribbon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221180%22%20height%3D%2292%22%20viewBox%3D%220%200%201180%2092%22%3E%3Crect%20x%3D%228%22%20y%3D%2240%22%20width%3D%221164%22%20height%3D%2246%22%20rx%3D%228%22%20fill%3D%22%23253b59%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%22124%22%20y%3D%2234%22%20width%3D%2262%22%20height%3D%223%22%20rx%3D%221.5%22%20fill%3D%22%238fb9ff%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2245%22%20width%3D%22102%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%231c2736%22%20stroke%3D%22%238fb9ff40%22%2F%3E%3Cg%20transform%3D%22translate(18%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%238fb9ff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m9%205-6%206%206%206M3%2011h10a7%207%200%200%201%207%207%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(122%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%238fb9ff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m7%205-6%206%206%206m6-12-6%206%206%206M7%2011h7a7%207%200%200%201%207%207%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(226%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%238fb9ff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m15%205%206%206-6%206M21%2011H11a7%207%200%200%200-7%207%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(330%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%238fb9ff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%225%22%20rx%3D%221%22%2F%3E%3Cpath%20d%3D%22M5%208v13h14V8M10%2012h4%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(434%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%23f29aa4%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%206h18M9%206V3h6v3M5%206l1%2015h12l1-15M10%2010v7M14%2010v7%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
-}
-
-.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-meeting {
-  --oc-accent: #c6adff;
-  --oc-soft: #382e50;
-  --oc-color-ribbon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221180%22%20height%3D%2292%22%20viewBox%3D%220%200%201180%2092%22%3E%3Crect%20x%3D%228%22%20y%3D%2240%22%20width%3D%221164%22%20height%3D%2246%22%20rx%3D%228%22%20fill%3D%22%23382e50%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%22124%22%20y%3D%2234%22%20width%3D%2264%22%20height%3D%223%22%20rx%3D%221.5%22%20fill%3D%22%23c6adff%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2245%22%20width%3D%22102%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23c6adff40%22%2F%3E%3Cg%20transform%3D%22translate(18%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m4%2012%205%205L20%206%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(122%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%23e6c779%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%229%22%2F%3E%3Cpath%20d%3D%22M12%207v5l3%202%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(226%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%23f29aa4%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%206%2012%2012M6%2018%2018%206%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(330%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%23c6adff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%225%22%20width%3D%2218%22%20height%3D%2216%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M16%203v4M8%203v4M3%2011h18M8%2015h2M14%2015h2M8%2018h2%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(434%2054)%20scale(0.75)%22%20fill%3D%22none%22%20stroke%3D%22%23c6adff%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m15%205%206%206-6%206M21%2011H11a7%207%200%200%200-7%207%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");
-}
-
-.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-spreadsheet {
-  --oc-accent: #7dd5a0;
-  --oc-soft: #203e33;
-  --oc-color-ribbon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221180%22%20height%3D%2292%22%20viewBox%3D%220%200%201180%2092%22%3E%3Crect%20x%3D%228%22%20y%3D%2240%22%20width%3D%221164%22%20height%3D%2246%22%20rx%3D%228%22%20fill%3D%22%23203e33%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%22124%22%20y%3D%2234%22%20width%3D%2244%22%20height%3D%223%22%20rx%3D%221.5%22%20fill%3D%22%237dd5a0%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%22164%22%20y%3D%2247%22%20width%3D%2234%22%20height%3D%2232%22%20rx%3D%225%22%20fill%3D%22%231c2736%22%20stroke%3D%22%237dd5a040%22%2F%3E%3Cg%20transform%3D%22translate(20%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%2214%22%20height%3D%2216%22%20rx%3D%222%22%2F%3E%3Crect%20x%3D%229%22%20y%3D%222%22%20width%3D%226%22%20height%3D%225%22%20rx%3D%221%22%2F%3E%3Cpath%20d%3D%22M9%2012h6M9%2016h5%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(72%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2010h11a6%206%200%200%201%200%2012M3%2010l5-5M3%2010l5%205%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(110%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%2010H10a6%206%200%200%200%200%2012M21%2010l-5-5M21%2010l-5%205%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(172%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2012h9a4%204%200%200%201%200%208H6V4h8a4%204%200%200%201%200%208%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(210%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%204H9M15%2020H5M15%204%209%2020%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(248%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%203v7a6%206%200%200%200%2012%200V3M4%2021h16%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(286%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%23f29aa4%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%2017%206-14%206%2014M8%2012h8M4%2022h16%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(324%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%23e6c779%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m9%2011%206-8%206%205-7%208-5-5ZM9%2011l-4%206%205%204%204-5M3%2022h8%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(390%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%206h12M9%2012h12M9%2018h12M3%206h.01M3%2012h.01M3%2018h.01%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(428%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h18M3%2010h12M3%2015h18M3%2020h12%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(466%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h18M6%2010h12M3%2015h18M6%2020h12%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(504%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h18M9%2010h12M3%2015h18M9%2020h12%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(570%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%221.5%22%2F%3E%3Cpath%20d%3D%22m21%2015-5-5L5%2021%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(608%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M3%209h18M3%2015h18M9%203v18%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(646%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m10%2013%204-4M8%2016l-2%202a4%204%200%200%201-6-6l5-5a4%204%200%200%201%206%200M16%208l2-2a4%204%200%200%201%206%206l-5%205a4%204%200%200%201-6%200%22%20transform%3D%22translate(1%200)%20scale(.9)%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(710%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%205a8%208%200%201%200%200%2014M3%2010h12M3%2014h10%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(748%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m19%205-14%2014%22%2F%3E%3Ccircle%20cx%3D%226.5%22%20cy%3D%226.5%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%2217.5%22%20r%3D%222.5%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(786%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%204H5l7%208-7%208h14%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(850%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%203v18m-4-4%204%204%204-4M14%205h7M14%2010h5M14%2015h3%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(888%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%204h18l-7%208v7l-4%202v-9Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(926%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%23efb47a%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%203v18h18M7%2016v-4M12%2016V8M17%2016V5%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M154%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M370%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M550%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M690%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M832%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3C%2Fsvg%3E");
-}
-
-.markdown-preview-view:where(.office-email, .office-meeting):where(:not(.office-demo)) .el-h1 + .el-blockquote blockquote {
-  border: 0;
-  padding: 0;
-  color: var(--oc-ink);
-  font-size: 14px;
-  line-height: 23px;
-}
-
-.markdown-preview-view:where(.office-email, .office-meeting):where(:not(.office-demo)) .el-h1 + .el-blockquote strong {
-  color: var(--oc-muted);
-}
-
-.markdown-preview-view.office-email:where(:not(.office-demo)) .el-hr hr {
-  width: 320px;
-  max-width: 100%;
-  margin: 0;
-  height: 1px;
-  border: 0;
-  background: var(--oc-line);
-}
-
-.markdown-preview-view.office-meeting:where(:not(.office-demo)) .el-h1 h1 {
-  position: relative;
-  padding-left: 72px;
-  min-height: 56px;
-  display: flex;
-  align-items: center;
-}
-
-.markdown-preview-view:where(.office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) .el-h1 + .el-p p {
-  color: var(--oc-muted);
-  font-size: 15px;
-  line-height: 23px;
-}
-
-.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) .el-table::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 40px;
-  background: var(--oc-formula) left top / 1400px 40px no-repeat var(--oc-surface);
-  border-block: 1px solid var(--oc-line);
-}
-
-.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) .el-table::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 36px;
-  background: var(--oc-sheets) left top / 700px 36px no-repeat var(--oc-alt);
-  border-block: 1px solid var(--oc-strong);
-}
-
-.markdown-preview-view:where(.office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer>.mod-footer::before {
-  content: "Lectura     ·     Español (España)";
-  display: block;
-  height: 28px;
-  padding: 4px 16px;
-  border-top: 1px solid var(--oc-line);
-  background: var(--oc-alt);
-  color: var(--oc-muted);
-  font: 400 13px/20px var(--oc-font);
-}
-
-.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) .el-table::before {
-  content: "fx";
-  padding: 9px 0 0 182px;
-  font: 400 var(--font-ui-small, 14px)/20px var(--oc-interface-font);
-}
-
-.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) .el-table::after {
-  content: "Hoja 1      Resumen      Datos";
-  padding: 6px 0 0 96px;
-  font: 400 var(--font-ui-small, 14px)/20px var(--oc-interface-font);
-}
-
-.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer>.mod-footer::before {
-  font-family: var(--oc-interface-font);
-}
-
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) *::before {
-  box-sizing: border-box;
-}
-
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) *::after {
-  box-sizing: border-box;
-}
-
-.theme-dark .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) :is(th, td) {
-  border-right: 1px solid #34465e;
-  border-bottom: 1px solid #34465e;
-}
-
-.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
-  border-bottom: 1px solid #1c273626;
-  box-shadow: inset 0 1px #1c273612;
-}
-
-/* Live Preview: el editor y sus tablas siguen siendo los controles nativos. */
-
-.theme-dark .markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::after {
-  border-bottom: 1px solid color-mix(in srgb, var(--oc-accent) 22%, #1c2736);
-}
-
-.markdown-preview-view.office-meeting:where(:not(.office-demo)) .el-h1 h1::before {
-  display: block;
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 52px;
-  height: 56px;
-  background: var(--oc-calendar) center / contain no-repeat;
-}
-
-.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) thead th:first-child {
-  outline: 2px solid var(--oc-accent);
-  outline-offset: -2px;
-  z-index: 1;
-}
-
-.theme-dark .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) tr::before {
-  border-bottom: 1px solid #34465e;
 }
 
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) thead th:first-child::before {
@@ -1290,7 +1272,7 @@ button:focus-visible {
 }
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-spreadsheet {
-  --oc-formula: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221400%22%20height%3D%2240%22%20viewBox%3D%220%200%201400%2040%22%3E%3Crect%20x%3D%2212%22%20y%3D%226%22%20width%3D%2290%22%20height%3D%2228%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%2282%22%20y%3D%2213%22%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22120%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%206%206%2018%22%2F%3E%3Cpath%20d%3D%22m6%206%2012%2012%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22148%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22212%22%20y%3D%227%22%20width%3D%221%22%20height%3D%2226%22%20rx%3D%220%22%20fill%3D%22%23e0e3e8%22%2F%3E%3C%2Fsvg%3E");
+  --oc-formula: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221400%22%20height%3D%2240%22%20viewBox%3D%220%200%201400%2040%22%3E%3Crect%20x%3D%2212%22%20y%3D%226%22%20width%3D%2290%22%20height%3D%2228%22%20rx%3D%224%22%20fill%3D%22%23fff%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%2282%22%20y%3D%2213%22%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22120%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%206%206%2018%22%2F%3E%3Cpath%20d%3D%22m6%206%2012%2012%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22148%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22212%22%20y%3D%227%22%20width%3D%221%22%20height%3D%2226%22%20rx%3D%220%22%20fill%3D%22%23e0e3e8%22%2F%3E%3Cpath%20d%3D%22M183%2029q3%200%204-5l2-10q1-4%205-2m-9%205h8m0%201%206%208m-7%200%208-8%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E");
   --oc-sheets: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22700%22%20height%3D%2236%22%20viewBox%3D%220%200%20700%2036%22%3E%3Csvg%20x%3D%2216%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012h14%22%2F%3E%3Cpath%20d%3D%22M12%205v14%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%2246%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23565e69%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%205h16%22%2F%3E%3Cpath%20d%3D%22M4%2012h16%22%2F%3E%3Cpath%20d%3D%22M4%2019h16%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%2278%22%20y%3D%220%22%20width%3D%2296%22%20height%3D%2235%22%20rx%3D%220%22%20fill%3D%22%23fff%22%2F%3E%3Crect%20x%3D%2290%22%20y%3D%2232%22%20width%3D%2272%22%20height%3D%223%22%20rx%3D%221%22%20fill%3D%22%231f7a4a%22%2F%3E%3C%2Fsvg%3E");
 }
 
@@ -1316,14 +1298,22 @@ button:focus-visible {
   border-radius: 0;
 }
 
-.markdown-preview-view.office-spreadsheet:where(:not(.office-demo))>.markdown-preview-sizer > .el-h1 {
-  padding: 14px 20px 4px;
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6, .el-p, .el-blockquote) {
+  position: relative;
+  counter-increment: oc-row;
+  min-height: 28px;
+  margin: 0;
+  padding: 3px 10px 3px 56px;
+  border-bottom: 1px solid var(--oc-line);
   background: var(--oc-surface);
+  color: var(--oc-ink);
+  overflow-wrap: anywhere;
 }
 
-.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) .el-h1 + .el-p {
-  padding: 0 20px 12px;
-  background: var(--oc-surface);
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6) {
+  background: var(--oc-soft);
+  color: var(--oc-accent);
+  padding-block: 5px;
 }
 
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo))>.markdown-preview-sizer>.mod-footer {
@@ -1339,6 +1329,8 @@ button:focus-visible {
   --oc-app-label: "Calendario";
   --oc-command-labels: "Aceptar     Provisional     Rechazar     Responder     Reenviar";
 }
+
+/* Live Preview: el editor y sus tablas siguen siendo los controles nativos. */
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-spreadsheet {
   --oc-app-label: "Hojas de cálculo";
@@ -1379,8 +1371,6 @@ button:focus-visible {
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) {
   --oc-page-max: 100%;
 }
-
-/* La hoja aplica formato al table-editor existente; no crea celdas nuevas. */
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-email {
   --oc-accent: #1a5fc2;
@@ -1485,10 +1475,37 @@ button:focus-visible {
   padding-left: 22px;
 }
 
-.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) .el-h1 + .el-p p {
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .mod-footer::before {
+  content: "Hoja 1";
+  display: block;
+  height: 36px;
+  padding: 6px 0 0 103px;
+  border-block: 1px solid var(--oc-strong);
+  background: var(--oc-sheets) left top / 700px 36px no-repeat var(--oc-alt);
+  color: var(--oc-accent);
+  font: 600 var(--font-ui-small, 14px)/20px var(--oc-interface-font);
+  pointer-events: none;
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > :is(.el-ul, .el-ol) > :is(ul, ol) {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > :is(.el-h1, .el-h2, .el-h3, .el-h4, .el-h5, .el-h6, .el-p, .el-blockquote)::before {
+  content: counter(oc-row);
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--oc-alt);
   color: var(--oc-muted);
-  font-size: 13px;
-  line-height: 20px;
+  border-right: 1px solid var(--oc-strong);
+  font: 400 13px/20px var(--oc-interface-font);
+  pointer-events: none;
 }
 
 .markdown-preview-view:where(.office-email, .office-meeting):where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote {
@@ -1508,6 +1525,33 @@ button:focus-visible {
   width: 44px;
   height: 44px;
   background: var(--oc-person) center / contain no-repeat;
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > :is(.el-ul, .el-ol) > :is(ul, ol) > li {
+  position: relative;
+  counter-increment: oc-row;
+  min-height: 28px;
+  margin: 0;
+  padding: 3px 10px 3px 56px;
+  border-bottom: 1px solid var(--oc-line);
+  background: var(--oc-surface);
+  color: var(--oc-ink);
+  overflow-wrap: anywhere;
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > :is(.el-ul, .el-ol) > :is(ul, ol) > li::before {
+  content: counter(oc-row);
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--oc-alt);
+  color: var(--oc-muted);
+  border-right: 1px solid var(--oc-strong);
+  font: 400 13px/20px var(--oc-interface-font);
+  pointer-events: none;
 }
 
 .markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) tbody tr:last-child td:first-child::before {
@@ -1532,6 +1576,12 @@ button:focus-visible {
   border-right-color: var(--oc-strong);
 }
 
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ .el-table {
+  padding-top: 0;
+}
+
+/* La hoja aplica formato al table-editor existente; no crea celdas nuevas. */
+
 .markdown-preview-view:where(.office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo))>.markdown-preview-sizer > :is(.mod-header, .mod-frontmatter) + [class^="el-"]:not(.mod-frontmatter) {
   padding-top: 52px;
 }
@@ -1553,42 +1603,16 @@ button:focus-visible {
   position: relative;
   width: 100%;
   max-width: 100%;
-  margin: 12px 0 0;
-  padding: 40px 0 36px;
+  margin: 0;
+  padding: 0;
   overflow: visible;
   border: 0;
   border-radius: 0;
   background: var(--oc-surface);
 }
 
-@container office-clean (max-width: 760px) {
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::after {
-  background-image: var(--oc-toolbar-small);
-}
-
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::after {
-  background-image: none;
-}
-
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > :is(.metadata-container, [class~="cm-contentContainer"]) {
-  width: calc(100% - 24px);
-  padding-inline: 20px;
-}
-
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-document, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] {
-  padding-inline: 24px;
-}
-
-.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] {
-  width: 100%;
-  padding-inline: 8px;
-}
-}
-
-/* Extend each native column and the row header below the data. */
-
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget {
-  --oc-blank-height: calc(12 * 28px);
+  --oc-blank-height: 0px;
   --oc-grid-line: #dde1e6;
 }
 
@@ -1614,7 +1638,7 @@ button:focus-visible {
 }
 
 .theme-dark .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)).office-spreadsheet {
-  --oc-formula: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221400%22%20height%3D%2240%22%20viewBox%3D%220%200%201400%2040%22%3E%3Crect%20x%3D%2212%22%20y%3D%226%22%20width%3D%2290%22%20height%3D%2228%22%20rx%3D%224%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%2282%22%20y%3D%2213%22%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22120%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%206%206%2018%22%2F%3E%3Cpath%20d%3D%22m6%206%2012%2012%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22148%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22212%22%20y%3D%227%22%20width%3D%221%22%20height%3D%2226%22%20rx%3D%220%22%20fill%3D%22%2334465e%22%2F%3E%3C%2Fsvg%3E");
+  --oc-formula: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221400%22%20height%3D%2240%22%20viewBox%3D%220%200%201400%2040%22%3E%3Crect%20x%3D%2212%22%20y%3D%226%22%20width%3D%2290%22%20height%3D%2228%22%20rx%3D%224%22%20fill%3D%22%231c2736%22%20stroke%3D%22%23848d98%22%2F%3E%3Csvg%20x%3D%2282%22%20y%3D%2213%22%20width%3D%2213%22%20height%3D%2213%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%209%206%206%206-6%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22120%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M18%206%206%2018%22%2F%3E%3Cpath%20d%3D%22m6%206%2012%2012%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%22148%22%20y%3D%2212%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%206%209%2017l-5-5%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%22212%22%20y%3D%227%22%20width%3D%221%22%20height%3D%2226%22%20rx%3D%220%22%20fill%3D%22%2334465e%22%2F%3E%3Cpath%20d%3D%22M183%2029q3%200%204-5l2-10q1-4%205-2m-9%205h8m0%201%206%208m-7%200%208-8%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E");
   --oc-sheets: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22700%22%20height%3D%2236%22%20viewBox%3D%220%200%20700%2036%22%3E%3Csvg%20x%3D%2216%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M5%2012h14%22%2F%3E%3Cpath%20d%3D%22M12%205v14%22%2F%3E%3C%2Fsvg%3E%3Csvg%20x%3D%2246%22%20y%3D%229%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b0bfd0%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%205h16%22%2F%3E%3Cpath%20d%3D%22M4%2012h16%22%2F%3E%3Cpath%20d%3D%22M4%2019h16%22%2F%3E%3C%2Fsvg%3E%3Crect%20x%3D%2278%22%20y%3D%220%22%20width%3D%2296%22%20height%3D%2235%22%20rx%3D%220%22%20fill%3D%22%231c2736%22%2F%3E%3Crect%20x%3D%2290%22%20y%3D%2232%22%20width%3D%2272%22%20height%3D%223%22%20rx%3D%221%22%20fill%3D%22%237dd5a0%22%2F%3E%3C%2Fsvg%3E");
 }
 
@@ -1644,22 +1668,9 @@ button:focus-visible {
   --oc-color-ribbon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221180%22%20height%3D%2292%22%20viewBox%3D%220%200%201180%2092%22%3E%3Crect%20x%3D%228%22%20y%3D%2240%22%20width%3D%221164%22%20height%3D%2246%22%20rx%3D%228%22%20fill%3D%22%23203e33%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%22124%22%20y%3D%2234%22%20width%3D%2244%22%20height%3D%223%22%20rx%3D%221.5%22%20fill%3D%22%237dd5a0%22%20stroke%3D%22none%22%2F%3E%3Crect%20x%3D%22164%22%20y%3D%2247%22%20width%3D%2234%22%20height%3D%2232%22%20rx%3D%225%22%20fill%3D%22%231c2736%22%20stroke%3D%22%237dd5a040%22%2F%3E%3Cg%20transform%3D%22translate(20%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%2214%22%20height%3D%2216%22%20rx%3D%222%22%2F%3E%3Crect%20x%3D%229%22%20y%3D%222%22%20width%3D%226%22%20height%3D%225%22%20rx%3D%221%22%2F%3E%3Cpath%20d%3D%22M9%2012h6M9%2016h5%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(72%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2010h11a6%206%200%200%201%200%2012M3%2010l5-5M3%2010l5%205%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(110%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%2010H10a6%206%200%200%200%200%2012M21%2010l-5-5M21%2010l-5%205%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(172%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2012h9a4%204%200%200%201%200%208H6V4h8a4%204%200%200%201%200%208%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(210%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%204H9M15%2020H5M15%204%209%2020%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(248%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%203v7a6%206%200%200%200%2012%200V3M4%2021h16%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(286%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%23f29aa4%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%2017%206-14%206%2014M8%2012h8M4%2022h16%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(324%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%23e6c779%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m9%2011%206-8%206%205-7%208-5-5ZM9%2011l-4%206%205%204%204-5M3%2022h8%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(390%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%206h12M9%2012h12M9%2018h12M3%206h.01M3%2012h.01M3%2018h.01%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(428%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h18M3%2010h12M3%2015h18M3%2020h12%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(466%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h18M6%2010h12M3%2015h18M6%2020h12%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(504%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205h18M9%2010h12M3%2015h18M9%2020h12%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(570%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%221.5%22%2F%3E%3Cpath%20d%3D%22m21%2015-5-5L5%2021%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(608%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M3%209h18M3%2015h18M9%203v18%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(646%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m10%2013%204-4M8%2016l-2%202a4%204%200%200%201-6-6l5-5a4%204%200%200%201%206%200M16%208l2-2a4%204%200%200%201%206%206l-5%205a4%204%200%200%201-6%200%22%20transform%3D%22translate(1%200)%20scale(.9)%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(710%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%205a8%208%200%201%200%200%2014M3%2010h12M3%2014h10%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(748%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m19%205-14%2014%22%2F%3E%3Ccircle%20cx%3D%226.5%22%20cy%3D%226.5%22%20r%3D%222.5%22%2F%3E%3Ccircle%20cx%3D%2217.5%22%20cy%3D%2217.5%22%20r%3D%222.5%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(786%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M19%204H5l7%208-7%208h14%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(850%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M7%203v18m-4-4%204%204%204-4M14%205h7M14%2010h5M14%2015h3%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(888%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%237dd5a0%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%204h18l-7%208v7l-4%202v-9Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(926%2053)%20scale(0.9166666666666666)%22%20fill%3D%22none%22%20stroke%3D%22%23efb47a%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%203v18h18M7%2016v-4M12%2016V8M17%2016V5%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M154%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M370%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M550%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M690%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3Cpath%20d%3D%22M832%2049v28%22%20stroke%3D%22%237dd5a0%22%20opacity%3D%22.18%22%2F%3E%3C%2Fsvg%3E");
 }
 
-/* Keep Obsidian's add-row handle next to the last editable cell. */
-
-.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget::before {
-  content: "fx";
-  padding: 9px 0 0 182px;
-  font: 400 var(--font-ui-small, 14px)/20px var(--oc-interface-font);
-}
-
-/* BEGIN OFFICE COLOR CHROME */
-
-/* Solo dibujos SVG; las etiquetas usan la fuente de interfaz de Obsidian. */
-
-.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget::after {
-  content: "Hoja 1      Resumen      Datos";
-  padding: 6px 0 0 96px;
-  font: 400 var(--font-ui-small, 14px)/20px var(--oc-interface-font);
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ .el-table :is(td, th) {
+  min-width: 76px;
+  padding-inline: 7px;
 }
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) .cm-line[class~="HyperMD-header"]::before {
@@ -1674,38 +1685,34 @@ button:focus-visible {
   text-align: right;
 }
 
+@container office-clean (max-width: 760px) {
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::after {
+  background-image: var(--oc-toolbar-small);
+}
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::after {
+  background-image: none;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > :is(.metadata-container, [class~="cm-contentContainer"]) {
+  width: calc(100% - 24px);
+  padding-inline: 20px;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-document, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] {
+  padding-inline: 24px;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] {
+  width: 100%;
+  padding-inline: 8px;
+}
+}
+
+/* Extend each native column and the row header below the data. */
+
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) .cm-table-widget :is(th, td)[align="center"] {
   text-align: center;
-}
-
-.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget::before {
-  content: "fx";
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 40px;
-  padding: 9px 0 0 182px;
-  border-block: 1px solid var(--oc-line);
-  background: var(--oc-formula) left top / 1400px 40px no-repeat var(--oc-surface);
-  font: 400 var(--font-ui-small, 14px)/20px var(--oc-interface-font);
-  pointer-events: none;
-}
-
-.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget::after {
-  content: "Hoja 1      Resumen      Datos";
-  position: absolute;
-  left: 0;
-  bottom: 0;
-  width: 100%;
-  height: 36px;
-  padding: 6px 0 0 96px;
-  border-block: 1px solid var(--oc-strong);
-  background: var(--oc-sheets) left top / 700px 36px no-repeat var(--oc-alt);
-  font: 400 var(--font-ui-small, 14px)/20px var(--oc-interface-font);
-  white-space: pre;
-  overflow: hidden;
-  pointer-events: none;
 }
 
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget table {
@@ -1714,7 +1721,6 @@ button:focus-visible {
   border-collapse: separate;
   border-spacing: 0;
   margin: 0;
-  counter-reset: oc-row;
   font: 400 var(--font-text-size)/var(--line-height-normal) var(--oc-font);
 }
 
@@ -1744,6 +1750,10 @@ button:focus-visible {
 .theme-dark .markdown-preview-view:where(.office-email, .office-meeting):where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote {
   border: 1px solid color-mix(in srgb, var(--oc-accent) 18%, #1c2736);
   background: linear-gradient(110deg, var(--oc-soft), #1c2736 85%);
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > :is(.el-ul, .el-ol) > :is(ul, ol) > li > .list-bullet {
+  display: none;
 }
 
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget tr::before {
@@ -1780,6 +1790,8 @@ button:focus-visible {
   pointer-events: none;
 }
 
+/* Keep Obsidian's add-row handle next to the last editable cell. */
+
 .markdown-preview-view.office-email:where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote::before {
   left: 16px;
   top: 20px;
@@ -1787,49 +1799,13 @@ button:focus-visible {
   background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2244%22%20height%3D%2244%22%20viewBox%3D%220%200%2044%2044%22%3E%3Cg%20transform%3D%22translate(10%209)%20scale(1)%22%20fill%3D%22none%22%20stroke%3D%22white%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%228%22%20r%3D%223%22%2F%3E%3Cpath%20d%3D%22M5%2021v-2a7%207%200%200%201%2014%200v2%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center / contain no-repeat var(--oc-brand);
 }
 
-/* Hide only the decorative SVG layers. Keep the header gradient at every width. */
-@container office-clean (max-width: 1100px) {
-.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
-  --oc-search: none;
-}
+/* BEGIN OFFICE COLOR CHROME */
 
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
-  --oc-search: none;
-}
-}
+/* Solo dibujos SVG; las etiquetas usan la fuente de interfaz de Obsidian. */
 
-@container office-clean (max-width: 420px) {
-.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
-  --oc-right: none;
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ .el-table :is(table, thead th)::before {
+  content: none;
 }
-
-.markdown-preview-view.office-email:where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote {
-  padding-left: 16px;
-}
-
-.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
-  --oc-right: none;
-}
-}
-
-/* END OFFICE COLOR CHROME */
-
-/* Obsidian sets bottom padding inline on every pane resize. A zero-duration
-   keyframe keeps the reading footer at the scroll limit without moving text
-   or changing the renderer's min-height for virtualized sections. */
-@keyframes office-mock-reading-end {
-to {
-  padding-bottom: 0;
-}
-}
-
-@container office-clean (min-width: 0) {
-.markdown-reading-view > .markdown-preview-view > .markdown-preview-sizer {
-  animation: office-mock-reading-end 0s forwards;
-}
-}
-
-/* Dark document surfaces and offline SVG variants. */
 
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget thead th::before {
   content: counter(oc-col, upper-alpha);
@@ -1864,7 +1840,7 @@ to {
   width: 100%;
   max-width: 100%;
   margin: 0;
-  padding: 26px 0 var(--oc-blank-height);
+  padding: 26px 0 max(16px, var(--oc-blank-height));
   overflow-x: auto;
 }
 
@@ -1971,6 +1947,54 @@ to {
   border-bottom: 1px solid #34465e;
 }
 
+/* Hide only the decorative SVG layers. Keep the header gradient at every width. */
+@container office-clean (max-width: 1100px) {
+.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
+  --oc-search: none;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
+  --oc-search: none;
+}
+}
+
+@container office-clean (max-width: 420px) {
+.markdown-preview-view:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .markdown-preview-sizer::before {
+  --oc-right: none;
+}
+
+.markdown-preview-view.office-email:where(:not(.office-demo)) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote {
+  padding-left: 16px;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
+  --oc-right: none;
+}
+}
+
+/* END OFFICE COLOR CHROME */
+
+/* Obsidian sets bottom padding inline on every pane resize. A zero-duration
+   keyframe keeps the reading footer at the scroll limit without moving text
+   or changing the renderer's min-height for virtualized sections. */
+@keyframes office-mock-reading-end {
+to {
+  padding-bottom: 0;
+}
+}
+
+@container office-clean (min-width: 0) {
+.markdown-reading-view > .markdown-preview-view > .markdown-preview-sizer {
+  animation: office-mock-reading-end 0s forwards;
+}
+}
+
+/* Dark document surfaces and offline SVG variants. */
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table ~ .el-table thead th:first-child {
+  outline: none;
+}
+
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget tr:focus-within::before {
   background: var(--oc-soft);
   color: var(--oc-accent);
@@ -1999,6 +2023,15 @@ to {
   border-right: inherit;
   background-image: repeating-linear-gradient(to bottom, transparent 0 27px, var(--oc-grid-line) 27px 28px);
   pointer-events: none;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer {
+  padding-top: calc(48px + var(--oc-toolbar-height) + 40px);
+  counter-reset: oc-row;
+}
+
+.markdown-preview-view.office-spreadsheet:where(:not(.office-demo)) > .markdown-preview-sizer > .el-table:nth-last-child(2):nth-last-child(1 of [class^="el-"]) {
+  --oc-blank-height: calc(12 * 28px);
 }
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > .inline-title {
@@ -2036,10 +2069,6 @@ to {
   border-radius: 0;
 }
 
-.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer {
-  padding-top: calc(48px + var(--oc-toolbar-height) + 16px);
-}
-
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget .table-cell-wrapper .cm-editor {
   min-width: 90px;
   background: var(--oc-surface);
@@ -2058,12 +2087,18 @@ to {
 }
 
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) .cm-table-widget > .table-wrapper > .table-row-btn {
-  top: calc(100% - var(--oc-blank-height));
+  top: calc(100% - max(16px, var(--oc-blank-height)));
   bottom: auto;
 }
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > .metadata-container {
   border-top: 3px solid var(--oc-accent);
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::after {
+  height: 132px;
+  background: var(--oc-color-ribbon) left top / 1180px 92px no-repeat,
+              var(--oc-formula) left 92px / 1400px 40px no-repeat var(--oc-surface);
 }
 
 .theme-dark .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer::before {
@@ -2095,6 +2130,11 @@ to {
   background-color: var(--oc-alt);
   border-top: 1px solid var(--oc-grid-line);
   border-right-color: var(--oc-strong);
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] {
+  position: relative;
+  padding-bottom: 36px;
 }
 
 .markdown-source-view.mod-cm6.is-live-preview:where(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet, .office-plain))):where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > .metadata-container[data-property-count="0"] {
@@ -2131,6 +2171,85 @@ to {
   border-radius: 0;
 }
 
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"]::after {
+  content: "Hoja 1";
+  display: block;
+  height: 36px;
+  padding: 6px 0 0 103px;
+  border-block: 1px solid var(--oc-strong);
+  background: var(--oc-sheets) left top / 700px 36px no-repeat var(--oc-alt);
+  color: var(--oc-accent);
+  font: 600 var(--font-ui-small, 14px)/20px var(--oc-interface-font);
+  pointer-events: none;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"]::after {
+  position: absolute;
+  inset: auto 0 0;
+}
+
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-gutters {
   display: none;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-line {
+  position: relative;
+  counter-increment: oc-row;
+  min-height: 28px;
+  margin: 0;
+  padding: 3px 10px 3px 56px;
+  border-bottom: 1px solid var(--oc-line);
+  background: var(--oc-surface);
+  color: var(--oc-ink);
+  overflow-wrap: anywhere;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-table-widget {
+  left: var(--size-4-4);
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-line::before {
+  content: counter(oc-row);
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--oc-alt);
+  color: var(--oc-muted);
+  border-right: 1px solid var(--oc-strong);
+  font: 400 13px/20px var(--oc-interface-font);
+  pointer-events: none;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-line[class~="HyperMD-header"] {
+  background: var(--oc-soft);
+  color: var(--oc-accent);
+  padding-block: 5px;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-line[class~="HyperMD-list-line"] {
+  left: 46px;
+  width: calc(100% - 46px);
+  padding-inline-start: 10px;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-line[class~="HyperMD-list-line"]::before {
+  left: -46px;
+  display: block;
+  padding: 4px 0 0 36px;
+  text-align: center;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-table-widget ~ .cm-table-widget :is(table, thead th)::before {
+  content: none;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-table-widget ~ .cm-table-widget > .table-wrapper {
+  padding-top: 0;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:where(:not(.office-demo)) > .cm-editor > .cm-scroller > .cm-sizer > [class~="cm-contentContainer"] > .cm-content > .cm-table-widget:nth-last-child(1 of .cm-table-widget, .cm-line:not([class~="HyperMD-empty-line"])) {
+  --oc-blank-height: calc(12 * 28px);
 }
