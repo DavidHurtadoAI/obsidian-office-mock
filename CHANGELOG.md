@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5 — 2026-12-13
+
+- Show all tables in a spreadsheet note on a single sheet with one formula bar and one sheet tab.
+- Display headings, paragraphs and list items as full-width rows between native Markdown tables.
+
 ## 1.0.4 — 2026-12-13
 
 - Stop scrolling at the end of Office Mock notes in Reading View, including after resizing the pane.

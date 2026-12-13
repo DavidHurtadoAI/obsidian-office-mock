@@ -38,6 +38,26 @@ for (const mode of ['.markdown-preview-view', '.markdown-source-view']) {
   assert.equal(styles.width, '100%', mode + ' blank columns follow cell widths');
   assert.equal(styles['pointer-events'], 'none', mode + ' blank rows cannot intercept editing');
 }
+// Worksheet chrome must belong to the note, even with several tables.
+const tabs = [], bars = [];
+tree.walkDecls(decl => {
+  if (decl.prop === 'content' && decl.value.includes('Hoja 1')) {
+    assert.equal(decl.value, '"Hoja 1"');
+    tabs.push(decl.parent.selector);
+  }
+  if (decl.value.includes('var(--oc-formula)')) bars.push(decl.parent.selector);
+});
+assert.equal(tabs.length, 2);
+assert.equal(bars.length, 2);
+for (const mode of ['.markdown-preview-view', '.markdown-source-view']) {
+  assert.ok(tabs.some(s => s.startsWith(mode) && !/el-table|cm-table-widget/.test(s)));
+  assert.ok(bars.some(s => s.startsWith(mode) && s.endsWith('sizer::after')));
+}
+tree.walkRules(rule => {
+  if (rule.selector.includes('.office-spreadsheet') && rule.selector.endsWith(' table')) {
+    assert.ok(!rule.nodes.some(d => d.prop === 'counter-reset' && d.value.includes('oc-row')));
+  }
+});
 // The renderer writes an inline bottom padding when the reading pane resizes.
 const readingEnd = 'office-mock-reading-end';
 const endRules = [];

@@ -1,4 +1,4 @@
-# Office Mock 1.0.4
+# Office Mock 1.0.5
 
 Tema independiente para Obsidian con documentos azules, correo azul, reuniones moradas y hojas de cálculo verdes. Tiene interfaz propia en claro y oscuro y respeta las fuentes y el tamaño de texto configurados en Obsidian.
 
@@ -15,6 +15,8 @@ Las notas normales se presentan como un documento. `cssclasses` permite elegir `
 En Live Preview puedes escribir en el texto y en las celdas de las tablas. `Tab` confirma y avanza; `Mayús+Tab` vuelve a la celda anterior. Los cambios siguen guardándose como Markdown. El modo Fuente conserva el editor nativo.
 
 El asunto o título va en un encabezado Markdown. Los datos de correo y convocatoria van en una cita Markdown inmediatamente posterior. La UI está definida en CSS; los archivos no contienen barras, HTML ni filas de relleno.
+
+En una nota con `office-spreadsheet`, las tablas comparten hoja, barra de fórmulas y pestaña. Los encabezados, los párrafos y las listas ocupan filas de ancho completo. Cada tabla conserva sus columnas y el desplazamiento horizontal. La numeración es orientativa. En notas largas, Live Preview puede renumerar las filas visibles cuando Obsidian descarga los bloques anteriores.
 
 Las cintas, búsqueda, pestañas y barra de fórmulas son decorativas. La edición y las tablas son las de Obsidian. No hay cálculos, envío de correo ni creación de reuniones. Los datos y adjuntos escritos en los ejemplos son ficticios.
 

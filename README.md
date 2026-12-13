@@ -18,6 +18,8 @@ The included Markdown examples, rendered in Obsidian.
 
 ### Spreadsheet
 
+All tables in an `office-spreadsheet` note share one formula bar and one sheet tab. Headings, paragraphs and lists appear as full-width rows. Each table keeps its own column widths and horizontal scrolling. Row numbers are visual guides. In long notes, Live Preview can renumber the visible rows as Obsidian unloads earlier blocks.
+
 ![Spreadsheet example with a green ribbon and an invoice table with clients, amounts and payment status](images/spreadsheet-light-preview.png)
 
 [Markdown example](examples/04%20-%20Facturacion%20T3%202026.md) · [Live Preview editing in dark mode](images/spreadsheet-dark-source.png)
@@ -26,7 +28,7 @@ The included Markdown examples, rendered in Obsidian.
 
 Until the theme is listed in Community Themes:
 
-1. Download `Office-Mock-1.0.4.zip` from the [latest release](https://github.com/DavidHurtadoAI/obsidian-office-mock/releases/latest).
+1. Download `Office-Mock-1.0.5.zip` from the [latest release](https://github.com/DavidHurtadoAI/obsidian-office-mock/releases/latest).
 2. Copy the extracted `Office Mock` folder into your vault's `.obsidian/themes/` folder. It must contain `theme.css` and `manifest.json` directly.
 3. Open **Settings → Appearance → Themes** and select **Office Mock**. Restart Obsidian if the new local theme is not yet listed.
 4. Copy the optional `examples` and `templates` folders into your vault.
