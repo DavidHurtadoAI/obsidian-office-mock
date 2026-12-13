@@ -16,9 +16,13 @@ The included Markdown examples, rendered in Obsidian.
 
 [Markdown example](examples/01%20-%20Propuesta%20comercial.md) · [Dark mode](images/email-dark-preview.png)
 
+### Attachments
+
+In Reading View, local file links in emails and documents get a paperclip and a filename. For simulated Office files, place a bold label before the internal link, for example `**Attachment** [Report.docx](Report.docx.md)`. To show a filename without a link, put it in backticks after the bold label. Plain text does not create an attachment or send a file.
+
 ### Spreadsheet
 
-All tables in an `office-spreadsheet` note share one formula bar and one sheet tab. Headings, paragraphs and lists appear as full-width rows. Each table keeps its own column widths and horizontal scrolling. Row numbers are visual guides. In long notes, Live Preview can renumber the visible rows as Obsidian unloads earlier blocks.
+All tables in an `office-spreadsheet` note share one formula bar and one sheet tab. Headings, paragraphs and lists appear as full-width rows. Titles of subsequent tables have one blank row above and below. Each table keeps its own column widths and horizontal scrolling. Row numbers are visual guides. In long notes, Live Preview can renumber the visible rows as Obsidian unloads earlier blocks.
 
 ![Spreadsheet example with a green ribbon and an invoice table with clients, amounts and payment status](images/spreadsheet-light-preview.png)
 
@@ -28,7 +32,7 @@ All tables in an `office-spreadsheet` note share one formula bar and one sheet t
 
 Until the theme is listed in Community Themes:
 
-1. Download `Office-Mock-1.0.5.zip` from the [latest release](https://github.com/DavidHurtadoAI/obsidian-office-mock/releases/latest).
+1. Download `Office-Mock-1.0.6.zip` from the [latest release](https://github.com/DavidHurtadoAI/obsidian-office-mock/releases/latest).
 2. Copy the extracted `Office Mock` folder into your vault's `.obsidian/themes/` folder. It must contain `theme.css` and `manifest.json` directly.
 3. Open **Settings → Appearance → Themes** and select **Office Mock**. Restart Obsidian if the new local theme is not yet listed.
 4. Copy the optional `examples` and `templates` folders into your vault.

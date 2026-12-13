@@ -98,6 +98,19 @@ for (const decl of declarations) {
     resources++;
   }
 }
+const spacing = [], attachments = new Set();
+tree.walkRules(rule => {
+  if (rule.selector.includes('.office-spreadsheet') && rule.selector.endsWith('+ .el-table::before')) spacing.push(...rule.nodes);
+  if (rule.nodes.some(d => d.prop === 'background' && d.value.includes('data:image/svg+xml'))) {
+    for (const selector of ['a.internal-link:is([data-href$=".pdf"', 'strong ~ code', '.el-blockquote code']) {
+      if (rule.selector.includes(selector)) attachments.add(selector);
+    }
+  }
+});
+const blank = Object.fromEntries(spacing.map(d => [d.prop,d.value]));
+assert.equal(blank.height, '28px', 'Leave a full row below the next table title');
+assert.equal(blank['counter-increment'], 'oc-row', 'Blank rows count towards the sheet total');
+assert.equal(attachments.size, 3, 'Embedded attachment icon for documents and emails');
 tree.walkRules(() => selectors++);
 assert.ok(css.includes('.theme-light') && css.includes('.theme-dark'));
 assert.ok(css.includes('office-plain') && css.includes('is-live-preview'));
