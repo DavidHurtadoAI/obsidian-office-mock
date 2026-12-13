@@ -176,9 +176,6 @@
 .markdown-preview-view:is(.office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo)>.markdown-preview-sizer>.mod-footer::before { content: "Lectura     ·     Español (España)"; display: block; height: 28px; padding: 4px 16px; border-top: 1px solid var(--oc-line); background: var(--oc-alt); color: var(--oc-muted); font: 400 13px/20px var(--oc-font); }
 .markdown-preview-view.office-spreadsheet:not(.office-demo)>.markdown-preview-sizer>.mod-footer { margin-top: 0; }
 
-@container office-clean (max-width: 1100px) {
-  .markdown-preview-view:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo)>.markdown-preview-sizer::before { background-image: var(--oc-appbar), var(--oc-right); background-size: 360px 48px, 132px 48px; background-position: left center, right 12px center; }
-}
 @container office-clean (max-width: 760px) {
   .markdown-preview-view:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo)>.markdown-preview-sizer::after { background-image: var(--oc-toolbar-small); }
   .markdown-preview-view:is(.office-email, .office-meeting, .office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo)>.markdown-preview-sizer > [class^="el-"] { width: calc(100% - 24px); padding-inline: 24px; }
@@ -186,7 +183,6 @@
   .markdown-preview-view:is(.office-document, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo) h1 { font-size: 28px; line-height: 36px; }
 }
 @container office-clean (max-width: 420px) {
-  .markdown-preview-view:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo)>.markdown-preview-sizer::before { background-image: var(--oc-appbar); background-position: left center; background-size: 360px 48px; }
   .markdown-preview-view.office-email:not(.office-demo) .el-h1 + .el-blockquote blockquote { padding-left: 0; }
   .markdown-preview-view.office-email:not(.office-demo) .el-h1 + .el-blockquote blockquote::before { display: none; }
 }
@@ -493,18 +489,12 @@ DEALINGS IN THE SOFTWARE.
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:not(.office-demo) .cm-table-widget .table-cell-wrapper .cm-scroller { padding: 0; font-family: var(--oc-font); }
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:not(.office-demo) .cm-table-widget .table-cell-wrapper .cm-content { color: var(--oc-ink); caret-color: var(--oc-ink); font-family: var(--oc-font); }
 
-@container office-clean (max-width: 1100px) {
-  .markdown-source-view.mod-cm6.is-live-preview:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .cm-editor > .cm-scroller > .cm-sizer > .metadata-container [data-property-key="cssclasses"])))):not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer::before { background-image: var(--oc-appbar), var(--oc-right); background-position: left center, right 12px center; background-size: 360px 48px, 132px 48px; }
-}
 @container office-clean (max-width: 760px) {
   .markdown-source-view.mod-cm6.is-live-preview:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .cm-editor > .cm-scroller > .cm-sizer > .metadata-container [data-property-key="cssclasses"])))):not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer::after { background-image: var(--oc-toolbar-small); }
   .markdown-source-view.mod-cm6.is-live-preview:is(.office-email, .office-meeting):not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer::after { background-image: none; }
   .markdown-source-view.mod-cm6.is-live-preview:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .cm-editor > .cm-scroller > .cm-sizer > .metadata-container [data-property-key="cssclasses"])))):not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer > :is(.metadata-container, .cm-contentContainer) { width: calc(100% - 24px); padding-inline: 20px; }
   .markdown-source-view.mod-cm6.is-live-preview:is(.office-document, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .cm-editor > .cm-scroller > .cm-sizer > .metadata-container [data-property-key="cssclasses"])))):not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer > .cm-contentContainer { padding-inline: 24px; }
   .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer > .cm-contentContainer { width: 100%; padding-inline: 8px; }
-}
-@container office-clean (max-width: 420px) {
-  .markdown-source-view.mod-cm6.is-live-preview:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .cm-editor > .cm-scroller > .cm-sizer > .metadata-container [data-property-key="cssclasses"])))):not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer::before { background-image: var(--oc-appbar); background-position: left center; background-size: 360px 48px; }
 }
 
 /* BEGIN OFFICE COLOR CHROME */
@@ -569,7 +559,7 @@ DEALINGS IN THE SOFTWARE.
   background: var(--oc-appbar) left center / 360px 48px no-repeat,
               var(--oc-right) right 8px center / 156px 48px no-repeat,
               var(--oc-search) center center / 300px 48px no-repeat,
-              linear-gradient(105deg, var(--oc-deep), var(--oc-accent));
+              linear-gradient(105deg, var(--oc-deep), var(--oc-accent)) var(--oc-deep);
   border-bottom: 1px solid #ffffff26;
   box-shadow: inset 0 1px #ffffff12;
 }
@@ -605,20 +595,17 @@ DEALINGS IN THE SOFTWARE.
 .markdown-source-view.mod-cm6.is-live-preview:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .cm-editor > .cm-scroller > .cm-sizer > .metadata-container [data-property-key="cssclasses"])))):not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer > .metadata-container {
   border-top: 3px solid var(--oc-accent);
 }
-@container office-clean (max-width: 900px) {
+/* Hide only the decorative SVG layers. Keep the header gradient at every width. */
+@container office-clean (max-width: 1100px) {
 .markdown-preview-view:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo) > .markdown-preview-sizer::before,
 .markdown-source-view.mod-cm6.is-live-preview:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .cm-editor > .cm-scroller > .cm-sizer > .metadata-container [data-property-key="cssclasses"])))):not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer::before {
-  background-image: var(--oc-appbar), var(--oc-right), linear-gradient(105deg, var(--oc-deep), var(--oc-accent));
-  background-position: left center, right 8px center, center;
-  background-size: 360px 48px, 156px 48px, auto;
+  --oc-search: none;
 }
 }
 @container office-clean (max-width: 420px) {
 .markdown-preview-view:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo) > .markdown-preview-sizer::before,
 .markdown-source-view.mod-cm6.is-live-preview:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-source-view.mod-cm6.is-live-preview:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .cm-editor > .cm-scroller > .cm-sizer > .metadata-container [data-property-key="cssclasses"])))):not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer::before {
-  background-image: var(--oc-appbar), linear-gradient(105deg, var(--oc-deep), var(--oc-accent));
-  background-position: left center, center;
-  background-size: 360px 48px, auto;
+  --oc-right: none;
 }
 .markdown-preview-view.office-email:not(.office-demo) > .markdown-preview-sizer > .el-h1 + .el-blockquote blockquote {
   padding-left: 16px;

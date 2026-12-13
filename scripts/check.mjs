@@ -31,6 +31,12 @@ let selectors = 0, resources = 0;
 const declarations = [];
 tree.walkDecls(decl => declarations.push(decl));
 for (const decl of declarations) {
+  // A responsive background reset used to remove the gradient behind white labels.
+  if (decl.parent.parent.type === 'atrule' && decl.parent.parent.name === 'container'
+      && /(?:markdown-preview-sizer|cm-sizer)::before/.test(decl.parent.selector)
+      && ['background', 'background-image'].includes(decl.prop)) {
+    assert.ok(decl.value.includes('linear-gradient('), decl.parent.parent.params + ' must preserve the header gradient');
+  }
   assert.ok(!decl.important, 'No !important declarations');
   if (decl.prop === 'font-family') assert.ok(!/\b(?:Aptos|Calibri|Segoe|Inter|Arial)\b/i.test(decl.value), 'No imposed font family');
   if (decl.prop === '--font-text-size') assert.fail('Do not override the user font size');

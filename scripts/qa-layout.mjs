@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
-import { mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { connect } from './cdp.mjs';
 
 const root = new URL('../', import.meta.url);
+const {version} = JSON.parse(await readFile(new URL('manifest.json', root),'utf8'));
 await mkdir(new URL('.qa/', root), { recursive: true });
 const c = await connect();
 const run = (fn,arg) => c.evaluate('('+fn.toString()+')('+JSON.stringify(arg)+')');
@@ -27,7 +28,7 @@ try {
   await run(() => { app.workspace.leftSplit.collapse(); app.workspace.rightSplit.collapse(); });
   for (const dark of [false,true]) {
     await run(dark => { document.body.classList.toggle('theme-dark',dark); document.body.classList.toggle('theme-light',!dark); },dark);
-    for (const mode of ['preview','source']) for (const width of [1400,390,320]) {
+    for (const mode of ['preview','source']) for (const width of [1400,935,390,320]) {
       await c.send('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:1,mobile:false});
       for (const [type,name] of cases) {
         await run(async({file,mode}) => {
@@ -45,6 +46,7 @@ try {
           const s=p.querySelector(mode==='preview'?'.markdown-preview-sizer':'.cm-sizer');
           const r=v.containerEl.getBoundingClientRect();p.scrollTop=0;
           return{overflow:p.scrollWidth-p.clientWidth,width:p.clientWidth,bar:getComputedStyle(s,'::before').color,
+            gradient:getComputedStyle(s,'::before').backgroundImage.includes('linear-gradient('),
             ink:getComputedStyle(p).getPropertyValue('--oc-ink').trim(),surface:getComputedStyle(p).getPropertyValue('--oc-surface').trim(),
             headings:[...p.querySelectorAll('h1,h2,h3,.cm-header-1,.cm-header-2,.cm-header-3')].map(e=>getComputedStyle(e).color),
             clip:{x:r.x,y:r.y,width:r.width,height:r.height,scale:1}};
@@ -53,6 +55,7 @@ try {
         assert.equal(state.ink,dark?'#e7edf5':'#1d2127');
         assert.equal(state.surface,dark?'#1c2736':'#fff');
         assert.equal(state.bar,'rgb(255, 255, 255)');
+        assert.ok(state.gradient,JSON.stringify({dark,mode,width,type,...state}));
         for(const fg of state.headings)assert.ok(contrast(fg,dark?'#1c2736':'#ffffff')>=4.5,JSON.stringify({dark,mode,width,type,fg}));
         checks.push(`${dark?'dark':'light'} / ${mode} / ${width}px / ${type}: fits, readable surfaces and colored header`);
         if(width===1400){
@@ -73,7 +76,7 @@ try {
     if(!state.left)app.workspace.leftSplit.expand();if(!state.right)app.workspace.rightSplit.expand();
   },original);
   await c.send('Emulation.setDeviceMetricsOverride',{width:original.width,height:original.height,deviceScaleFactor:1,mobile:false});
-  await writeFile(new URL('.qa/layout-results.json',root),JSON.stringify({version:'1.0.0',checks},null,2)+'\n');
+  await writeFile(new URL('.qa/layout-results.json',root),JSON.stringify({version,checks},null,2)+'\n');
   c.close();
 }
 console.log(`${checks.length} layout checks passed; native screenshots captured.`);

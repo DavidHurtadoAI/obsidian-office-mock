@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 — 2026-12-13
+
+- Keep the colored header visible when the pane narrows, including widths between 900 and 1100 pixels.
+- Check responsive header backgrounds in CI and cover a 935 px viewport in native layout tests.
+
 ## 1.0.1 — 2026-11-01
 
 - Keep the standard MIT license text alone in `LICENSE` so GitHub can recognize it.
