@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 — 2026-12-13
+
+- Align blank spreadsheet rows with the row numbers and the actual width of each column in Reading View and Live Preview.
+- Prevent decorative grid lines from showing through populated cells.
+
 ## 1.0.2 — 2026-12-13
 
 - Keep the colored header visible when the pane narrows, including widths between 900 and 1100 pixels.
