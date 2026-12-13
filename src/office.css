@@ -652,3 +652,15 @@ DEALINGS IN THE SOFTWARE.
 }
 }
 /* END OFFICE COLOR CHROME */
+
+/* Obsidian sets bottom padding inline on every pane resize. A zero-duration
+   keyframe keeps the reading footer at the scroll limit without moving text
+   or changing the renderer's min-height for virtualized sections. */
+@keyframes office-mock-reading-end {
+  to { padding-bottom: 0; }
+}
+@container office-clean (min-width: 0px) {
+  .markdown-reading-view > .markdown-preview-view > .markdown-preview-sizer {
+    animation: office-mock-reading-end 0s forwards;
+  }
+}

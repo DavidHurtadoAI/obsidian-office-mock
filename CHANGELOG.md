@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4 — 2026-12-13
+
+- Stop scrolling at the end of Office Mock notes in Reading View, including after resizing the pane.
+- Check the final block and footer position in native layout tests. Live Preview and Source mode keep their existing scroll behavior.
+
 ## 1.0.3 — 2026-12-13
 
 - Align blank spreadsheet rows with the row numbers and the actual width of each column in Reading View and Live Preview.
