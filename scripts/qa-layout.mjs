@@ -29,7 +29,10 @@ async function measureEnd(p) {
     const footer = s.querySelector(':scope > .mod-footer');
     const last = footer?.previousElementSibling;
     const rect = p.getBoundingClientRect();
-    const gap = footer ? rect.bottom - footer.getBoundingClientRect().bottom : null;
+    const sheet = p.classList.contains('office-spreadsheet');
+    const tabHeight = sheet ? parseFloat(getComputedStyle(p,'::after').height) : 0;
+    const end = sheet ? s : footer;
+    const gap = end ? rect.bottom - end.getBoundingClientRect().bottom - tabHeight : null;
     const bottom = p.scrollHeight - p.clientHeight - p.scrollTop;
     const ready = bottom <= 1 && last?.className.startsWith('el-') && last.offsetHeight > 0;
     result = {
@@ -70,7 +73,7 @@ try {
           const end = await c.evaluate('(' + measureEnd.toString() + ')(officeLayoutLeaf.view.previewMode.containerEl.querySelector(".markdown-preview-view"))');
           assert.ok(end.padding === 0 && end.stable && end.lastVisible
             && end.gap !== null && end.gap >= -2
-            && (!end.scrollable || end.gap <= 1), JSON.stringify({dark, width, type, end}));
+            && ((!end.scrollable && type !== 'spreadsheet') || end.gap <= 1), JSON.stringify({dark, width, type, end}));
           await run(() => { officeLayoutLeaf.view.previewMode.containerEl.querySelector('.markdown-preview-view').scrollTop = 0; });
           await pause(250);
         }

@@ -38,6 +38,15 @@ for (const mode of ['.markdown-preview-view', '.markdown-source-view']) {
   assert.equal(styles.width, '100%', mode + ' blank columns follow cell widths');
   assert.equal(styles['pointer-events'], 'none', mode + ' blank rows cannot intercept editing');
 }
+// Empty rows fill the reading pane without changing the note or its scroll limit.
+const filler = [];
+tree.walkRules(rule => {
+  if (rule.selector.startsWith('.markdown-preview-view.office-spreadsheet')
+      && rule.selector.endsWith('> .mod-footer::before')) filler.push(...rule.nodes);
+});
+const fill = Object.fromEntries(filler.map(d => [d.prop,d.value]));
+assert.equal(fill['pointer-events'], 'none');
+assert.match(fill.background, /28px repeat-y/);
 // Worksheet chrome must belong to the note, even with several tables.
 const tabs = [], bars = [];
 tree.walkDecls(decl => {

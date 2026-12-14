@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7 — 2026-12-14
+
+- Fill unused spreadsheet space with blank rows in Reading View. Keep the sheet tab at the bottom of short panes, including sheets that end in text.
+
 ## 1.0.6 — 2026-12-13
 
 - Show a paperclip and filename for file links and marked attachments in document and email Reading View.
