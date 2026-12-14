@@ -158,7 +158,7 @@
   background: var(--oc-color-ribbon) left top / 1180px 92px no-repeat,
               var(--oc-formula) left 92px / 1400px 40px no-repeat var(--oc-surface);
 }
-.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .mod-footer::before, .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer > .cm-contentContainer::after {
+.markdown-preview-view.office-spreadsheet:not(.office-demo)::after, .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer > .cm-contentContainer::after {
   content: "Hoja 1";
   display: block;
   height: 36px;
@@ -233,8 +233,54 @@
 }
 .markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .el-table ~ .el-table thead th:first-child { outline: none; }
 
-/* Extend the grid only when the table ends the note. */
-.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .el-table:nth-last-child(2):nth-last-child(1 of [class^="el-"]),
+/* Reading View stretches only the empty part of the sheet. */
+.markdown-preview-view.office-spreadsheet:not(.office-demo) {
+  display: flex;
+  flex-direction: column;
+}
+.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+  overflow: clip;
+}
+.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > * {
+  flex-shrink: 0;
+}
+/* The renderer caches the footer height. Keep the tab outside that cache. */
+.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .mod-footer {
+  display: block;
+  margin: 0;
+  height: 0;
+  position: relative;
+}
+.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .mod-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 100vh;
+  border: 0;
+  padding: 0;
+  pointer-events: none;
+  background: linear-gradient(to top, var(--oc-line) 1px, transparent 1px) left top / 100% 28px repeat-y,
+              linear-gradient(to right, var(--oc-alt) 45px, var(--oc-strong) 45px 46px, var(--oc-surface) 46px);
+}
+.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .el-table + .mod-footer {
+  display: none;
+}
+.markdown-preview-view.office-spreadsheet:not(.office-demo)::after {
+  box-sizing: border-box;
+  flex: 0 0 auto;
+}
+.markdown-preview-view.office-spreadsheet:not(.office-demo) > .markdown-preview-sizer > .el-table:nth-last-child(2):nth-last-child(1 of [class^="el-"]) {
+  /* Clip each native column at the available height. */
+  --oc-blank-height: 100vh;
+  flex: 1 0 auto;
+  padding-bottom: 0;
+  overflow-y: hidden;
+}
+
+/* Live Preview keeps space below the last editable table. */
 .markdown-source-view.mod-cm6.is-live-preview.office-spreadsheet:not(.office-demo) > .cm-editor > .cm-scroller > .cm-sizer > .cm-contentContainer > .cm-content > .cm-table-widget:nth-last-child(1 of .cm-table-widget, .cm-line:not([class~="HyperMD-empty-line"])) {
   --oc-blank-height: calc(12 * 28px);
 }
@@ -257,7 +303,6 @@
 .markdown-preview-view:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo)>.markdown-preview-sizer>.mod-footer { display: block; margin: 32px 0 0; padding: 0; }
 .markdown-preview-view:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo)>.markdown-preview-sizer>.mod-footer > * { display: none; }
 .markdown-preview-view:is(.office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo)>.markdown-preview-sizer>.mod-footer::before { content: "Lectura     ·     Español (España)"; display: block; height: 28px; padding: 4px 16px; border-top: 1px solid var(--oc-line); background: var(--oc-alt); color: var(--oc-muted); font: 400 13px/20px var(--oc-font); }
-.markdown-preview-view.office-spreadsheet:not(.office-demo)>.markdown-preview-sizer>.mod-footer { margin-top: 0; }
 
 @container office-clean (max-width: 760px) {
   .markdown-preview-view:is(.office-email, .office-meeting, .office-document, .office-spreadsheet, :where(.markdown-reading-view > .markdown-preview-view:not(.office-demo, .office-email, .office-meeting, .office-document, .office-spreadsheet):not(:has(> .markdown-preview-sizer > .mod-header [data-property-key="cssclasses"])))):not(.office-demo)>.markdown-preview-sizer::after { background-image: var(--oc-toolbar-small); }
